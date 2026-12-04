@@ -292,6 +292,43 @@ window.POKOPIA_TRANSLATIONS = {
     'Montagne de pommes':                     'Abundant Apples',
     'Coin tarte aux pommes sucrée':           'Sweet Apple Pie',
     'Cuisine pomme':                          'Apple Kitchen',
+    // Habitats Fonds Bulleux (noms officiels Serebii)
+    'Algues et filets':                       'Seaweed and Netting',
+    'Arène de la sirène en short':            "Mermaid's Gym",
+    'Assortiment de coraux':                  'Coral Congregation',
+    'Atelier smoothie':                       'Smoothie-Making Spot',
+    'Bain moussant':                          'Bubbly Bathtub',
+    'Boutique marine':                        'Marine Shop',
+    'Chambre somptueuse':                     'Gorgeous Sleeping Area',
+    'Cheminées rocheuses inquiétantes':       'Creepy Chimney Rocks',
+    'Coffre au trésor abandonné':             'Discarded Treasure',
+    'Coin de barbotage dans la boue':         'Muddy Playtime',
+    'Coin moussu ardent':                     'Molten Mossy Rest Spot',
+    'Coin moussu marin':                      'Marine Mossy Rest Spot',
+    'Éclairage sens dessus dessous':          'Topsy-Turvy',
+    'Embarcadère':                            'Canoe Dock',
+    'Endroit nostalgique':                    'Nostalgia Zone',
+    'Espace de beauté océanique':             'Marine Makeup Stand',
+    'Espace de jeu maritime':                 'Playing Sailor',
+    'Espace de relaxation douillet':          'Fluffy Relaxation',
+    'Forage aux cheminées rocheuses':         'Chimney Rocks Dig Site',
+    'Hautes herbes sous-marines':             'Basin Tall Grass',
+    'Hautes herbes sous-marines et coraux':   'Basin Tall Grass and Coral',
+    'Hautes herbes sous-marines et tas de sable': 'Sandy Basin Tall Grass',
+    'Parterre de fleurs et algues ondoyantes': 'Swaying Flower Bed and Seaweed',
+    'Parterre de fleurs ondoyantes':          'Swaying Flower Bed',
+    'Parterre de fleurs ondoyantes et coraux': 'Swaying Flower Bed and Coral',
+    'Sac de frappe qui a du mordant':         'Biteable Punching Bag',
+    'Salon de thé au thème naval':            'Marine Teatime',
+    'Salon traditionnel marin':               'Ocean Rest Spot',
+    'Scène bulleuse':                         'Bubbly Stage',
+    'Scène de concert sophistiqué':           'Elegant Concert',
+    'Scène étincelante pour trio':            'Glowing Stage for Three',
+    'Spa de boue':                            'Muddy Spa',
+    'Trésor étincelant':                      'Treasure Chest and Sparkling Jewels',
+    'Trésors de la mer':                      'Ocean Treasures',
+    'Zone de conférence sableuse':            'Sandy Speech',
+    'Zone de fouille dans le sable':          'Sandy Digging Spot',
   },
 };
 
@@ -317,7 +354,7 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Grosse pierre":                   "Large Rock",
   "Pierre sèche":                    "Dry Rock",
   "Rocher Force":                    "Strength Rock",
-  "Rocher ardent":                   "Fiery Rock",
+  "Rocher ardent":                   "Molten Rock",
   "Rocher moussu":                   "Mossy Rock",
   "Mousse":                          "Moss",
   "Stalagmites":                     "Stalagmites",
@@ -375,7 +412,7 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Canapé pop art":                  "Pop Art Sofa",
   "Canapé style naturel":            "Natural Style Sofa",
   "Coussin ordinaire":               "Ordinary Cushion",
-  "Fauteuil chic":                   "Chic Armchair",
+  "Fauteuil chic":                   "Chic Chair",
   "Hamac balnéaire":                 "Seaside Hammock",
   "Siège en paille":                 "Straw Seat",
   "Chaise antique":                  "Antique Chair",
@@ -530,7 +567,7 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Sacs de sable":                   "Sandbags",
   "Baril":                           "Barrel",
   "Tonneau":                         "Barrel",
-  "Barre de bateau":                 "Boat Rail",
+  "Barre de bateau":                 "Ship's Wheel",
   "Boîte à surprise":                "Surprise Box",
   "Ballons de baudruche":            "Balloons",
   "Gâteau ruban":                    "Ribbon Cake",
@@ -544,7 +581,7 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Nécessaire à tricot":             "Knitting Kit",
   "Brouette":                        "Wheelbarrow",
   "Charrette":                       "Cart",
-  "Chariot":                         "Trolley",
+  "Chariot":                         "Push Cart",
   "Bicyclette":                      "Bicycle",
   "Pneu récréatif":                  "Recreational Tire",
   "Pneus":                           "Tires",
@@ -610,6 +647,8 @@ window.POKOPIA_TRANSLATIONS.items = {
   "alimenté":                        "(powered)",
   "allumé":                          "(lit)",
   "allumée":                         "(lit)",
+  "(alimentée)":                     "(powered)",
+  "(alimenté)":                      "(powered)",
   // Générique
   "N'importe quel buisson":          "Any bush",
   // Plage / extérieur
@@ -657,19 +696,74 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Table (au choix)":                "Table (any)",
   "Siège (au choix)":                "Seat (any)",
   "(au choix)":                      "(any)",
+  // Fonds Bulleux (noms officiels Serebii)
+  "Herbe des fonds marins":          "Seabed Tall Grass",
+  "Fleurs des fonds marins":         "Seabed Flowers",
+  "Corail de petite taille":         "Small Coral",
+  "Corail oblong":                   "Tall Coral",
+  "Coraux multicolores":             "Colorful Corals",
+  "Algues hautes":                   "Lush Seaweed",
+  "Filet":                           "Netting",
+  "Cheminées rocheuses":             "Chimney Rocks",
+  "Mousse marine":                   "Sea Moss",
+  "Tas de sable":                    "Sandpile",
+  "Jouets de plage":                 "Sandtoys",
+  "Rondins flottants":               "Floating Logs",
+  "Machine à bulles":                "Bubble Machine",
+  "Dentier en Or":                   "Gold Teeth",
+  "Micro de table":                  "Tabletop Mic",
+  "Coussin géant":                   "Cushion Bed",
+  "Éclairage (au choix)":            "Lighting (any)",
+  "Peluche (au choix)":              "Doll (any)",
+  "Commode antique":                 "Antique Chest",
+  "Cadre photo":                     "Photo Frame",
+  "Lanterne":                        "Lantern",
+  "Boîte à musique":                 "Music Box",
+  "Jouet Sepiatop":                  "Windup Inkay",
+  "Produit de bain":                 "Bathtime Set",
+  "Produits de bain":                "Bathtime Set",
+  "Fontaine Léviator":               "Gyarados Fountain",
+  "Banc ou Canapé (au choix)":       "Bench or Sofa (any)",
+  "Coussin coquillage":              "Seashell Seat",
+  "Lampion":                         "Lampion",
+  "Commode à entrelacs":             "Ornate Stand",
+  "Lit à entrelacs":                 "Ornate Bed",
+  "Paravent à entrelacs":            "Ornate Partition",
+  "Coffre au trésor imposant":       "Big Treasure Chest",
+  "Bijoux scintillants":             "Sparkling Jewelry",
+  "Caisse":                          "Cash Register",
+  "Commode océanique":               "Marine Chest",
+  "Armoire océanique":               "Marine Closet",
+  "Coiffeuse océanique":             "Marine Dresser",
+  "Siège océanique":                 "Marine Chair",
+  "Canapé océanique":                "Marine Sofa",
+  "Bateau en bouteille":             "Bottled Ship",
+  "Service à thé":                   "Tea Set",
+  "Scène portative":                 "Small Stage",
+  "Lampe coquillage":                "Shell Lamp",
+  "Harpe":                           "Harp",
+  "Plot transmetteur sans fil":      "Wireless Power-Transmitter Post",
+  "Piédestal (au choix)":            "Pedestal (any)",
+  "Super Ball décorative":           "Decorative Great Ball",
+  "Soin Ball décorative":            "Decorative Heal Ball",
+  "Rapide Ball décorative":          "Decorative Quick Ball",
+  "Scuba Ball décorative":           "Decorative Dive Ball",
+  "Filet Ball décorative":           "Decorative Net Ball",
+  "Appât Ball décorative":           "Decorative Lure Ball",
 };
 
 // Fonction de traduction des ressources
+// Remplacement en une seule passe (clés les plus longues d'abord) : un texte déjà
+// traduit n'est jamais retraduit (ex. « Micro sur pied » → « Microphone Stand »,
+// et non « Microphonephone Stand »).
+let _ressourceRegex = null;
 window.POKOPIA_TRANSLATIONS.translateRessource = function(text) {
   if (!text) return text;
   const dict = window.POKOPIA_TRANSLATIONS.items;
-  let result = text;
-  // Trier par longueur décroissante pour éviter les remplacements partiels
-  const keys = Object.keys(dict).sort((a, b) => b.length - a.length);
-  for (const fr of keys) {
-    if (result.includes(fr)) {
-      result = result.split(fr).join(dict[fr]);
-    }
+  if (!_ressourceRegex) {
+    const keys = Object.keys(dict).sort((a, b) => b.length - a.length)
+      .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    _ressourceRegex = new RegExp(keys.join('|'), 'g');
   }
-  return result;
+  return text.replace(_ressourceRegex, fr => dict[fr]);
 };

@@ -756,8 +756,8 @@
           }
         ],
         "rarete": {
-          "label": "Rare",
-          "etoiles": 2
+          "label": "Très rare",
+          "etoiles": 3
         },
         "zones": "Fonds-Bulleux"
       },
@@ -2282,7 +2282,92 @@
       "Recherche",
       "Combustion"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Espace de jeu maritime",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/236.png",
+        "ressources": "Caisse en bois x1, Barre de bateau x1, Coffre au trésor imposant x1, Bateau en bouteille x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Fonds-Bulleux"
+      },
+      {
+        "nom": "Trésors de la mer",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/240.png",
+        "ressources": "Commode océanique x1, Bateau en bouteille x1, Bijoux scintillants x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Fonds-Bulleux"
+      }
+    ],
     "trouve": false
   },
   {
@@ -2296,7 +2381,50 @@
       "Recherche",
       "Combustion"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Salon de thé au thème naval",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/251.png",
+        "ressources": "Chariot x1, Table chic x1, Fauteuil chic x2, Service à thé x1, Bateau en bouteille x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Fonds-Bulleux"
+      }
+    ],
     "trouve": false
   },
   {
@@ -3167,14 +3295,53 @@
   {
     "id": 2043,
     "pokedexId": "833",
-    "nom": "Khélocrock",
+    "nom": "Khélocrok",
     "nom_en": "Chewtle",
-    "slug": "khelocrock",
+    "slug": "khelocrok",
     "image": "https://www.pokebip.com/pokedex-images/300/833.png?v=1.0",
     "materiaux": [
       "Coupe de bois"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Atelier smoothie",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/241.png",
+        "ressources": "Blender x1, Plat (au choix) x1, Table (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Fonds-Bulleux"
+      }
+    ],
     "trouve": false
   },
   {

@@ -120,7 +120,7 @@ async function scrapeHabitat(href) {
 }
 
 // ── Page Pokémon → spécialités, horaires, météo, habitats ──
-async function scrapePokemon(href, defaultZone) {
+export async function scrapePokemon(href, defaultZone) {
   const $ = cheerio.load(await fetchPage(`${BASE}/${href}`));
 
   const materiaux = [];
