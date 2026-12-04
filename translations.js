@@ -280,11 +280,18 @@ window.POKOPIA_TRANSLATIONS = {
     'Zone piégée':                            'Trapped Zone',
     'Étang avec plantes flottantes':          'Pond with Floating Plants',
     // Habitats événements
-    'Tapis de fleurs jaunes':                 'Yellow Flower Carpet',
-    "Kit d'excursion":                        'Excursion Kit',
-    'Coin pique-nique fleuri':                'Flowery Picnic Spot',
-    'Kit de chasse aux trésors':              'Treasure Hunting Kit',
+    'Tapis de fleurs jaunes':                 'Yellow Carpet',
+    "Kit d'excursion":                        'Field-Trip Friends',
+    'Coin pique-nique fleuri':                'Dandelion Lunchtime',
+    'Kit de chasse aux trésors':              'Treasure-Hunting Set',
     'Chambre ciel étoilé':                    'Surrounded by Stars',
+    'Plage ludique':                          'Exciting Beach',
+    'Activités de plage':                     'Marine Leisure Activities',
+    'Coin friandises ou hantise':             'Give Me Something Good to Eat',
+    'Citrouilles inquiétantes':               'Creepy Pumpkins',
+    'Montagne de pommes':                     'Abundant Apples',
+    'Coin tarte aux pommes sucrée':           'Sweet Apple Pie',
+    'Cuisine pomme':                          'Apple Kitchen',
   },
 };
 
@@ -626,6 +633,30 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Lit ciel étoilé":                 "Starry Sky Bed",
   "Table nuage":                     "Cloud Table",
   "Lampe Jirachi (allumée)":         "Jirachi Lamp (lit)",
+  // Des écailles pour Barpau
+  "Lit de sable":                    "Sand Bed",
+  "Bouée géante":                    "Big Swim Ring",
+  "Bouée":                           "Swim Ring",
+  "Glacière":                        "Cooler",
+  "Kit de volley-ball de plage":     "Beach Volleyball Set",
+  // Les surprises sucrées de Pitrouille
+  "Table gigantesque":               "Giant Table",
+  "Seau de bonbons":                 "Candy Bucket",
+  "Diffuseur de fumée spectrale":    "Ghost Smoke Projector",
+  "Lampadaire Desséliande":          "Trevenant Streetlight",
+  "Pile de lanternes citrouilles":   "Pumpkin Lantern Tower",
+  "Lanterne citrouille":             "Pumpkin Lantern",
+  // Des pommes pour Verpom
+  "Panier de cueillette":            "Harvest Basket",
+  "Arbre à Pommes Nectar":           "Syrupy Apple Tree",
+  "Tarte aux pommes":                "Apple Pie",
+  "Extracteur de jus de fruits pomme": "Appley Blender",
+  "Saladier Pomdramour":             "Dipplin Mixing Bowl",
+  "Balance de cuisine":              "Kitchen Scale",
+  // Génériques « au choix »
+  "Table (au choix)":                "Table (any)",
+  "Siège (au choix)":                "Seat (any)",
+  "(au choix)":                      "(any)",
 };
 
 // Fonction de traduction des ressources

@@ -376,9 +376,54 @@
     "nom_en": "Feebas",
     "slug": "barpau",
     "image": "https://www.pokebip.com/pokedex-images/300/349.png?v=1.0",
-    "materiaux": [],
-    "evenement": "Nouvel événement (à partir du 12 août 2026)",
-    "habitats": [],
+    "materiaux": [
+      "Arrosage"
+    ],
+    "evenement": "Des écailles pour Barpau (13-28 août 2026)",
+    "habitats": [
+      {
+        "nom": "Plage ludique",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/264.png",
+        "ressources": "Lit de sable x2, Bouée géante x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false
   },
   {
@@ -388,8 +433,554 @@
     "nom_en": "Milotic",
     "slug": "milobellus",
     "image": "https://www.pokebip.com/pokedex-images/300/350.png?v=1.0",
+    "materiaux": [
+      "Arrosage",
+      "Animation"
+    ],
+    "evenement": "Des écailles pour Barpau (13-28 août 2026)",
+    "habitats": [
+      {
+        "nom": "Activités de plage",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/265.png",
+        "ressources": "Glacière x2, Bouée x1, Kit de volley-ball de plage x2",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1008,
+    "pokedexId": "710",
+    "nom": "Pitrouille",
+    "nom_en": "Pumpkaboo",
+    "slug": "pitrouille",
+    "image": "https://www.pokebip.com/pokedex-images/300/710.png?v=1.0",
+    "materiaux": [
+      "Animation"
+    ],
+    "evenement": "Les surprises sucrées de Pitrouille (17 octobre - 1er novembre 2026)",
+    "habitats": [
+      {
+        "nom": "Coin friandises ou hantise",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/266.png",
+        "ressources": "Table gigantesque x1, Seau de bonbons x2, Diffuseur de fumée spectrale x2, Table (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1009,
+    "pokedexId": "711",
+    "nom": "Banshitrouye",
+    "nom_en": "Gourgeist",
+    "slug": "banshitrouye",
+    "image": "https://www.pokebip.com/pokedex-images/300/711.png?v=1.0",
+    "materiaux": [
+      "Animation",
+      "Rangement"
+    ],
+    "evenement": "Les surprises sucrées de Pitrouille (17 octobre - 1er novembre 2026)",
+    "habitats": [
+      {
+        "nom": "Citrouilles inquiétantes",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/267.png",
+        "ressources": "Lampadaire Desséliande x1, Lanterne citrouille x1, Pile de lanternes citrouilles x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1010,
+    "pokedexId": "840",
+    "nom": "Verpom",
+    "nom_en": "Applin",
+    "slug": "verpom",
+    "image": "https://www.pokebip.com/pokedex-images/300/840.png?v=1.0",
+    "materiaux": [
+      "Fertilisation"
+    ],
+    "evenement": "Des pommes pour Verpom (16 novembre - 1er décembre 2026)",
+    "habitats": [
+      {
+        "nom": "Montagne de pommes",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/268.png",
+        "ressources": "Panier de cueillette x1, Arbre à Pommes Nectar (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      },
+      {
+        "nom": "Coin tarte aux pommes sucrée",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/269.png",
+        "ressources": "Tarte aux pommes x1, Siège (au choix) x1, Table (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      },
+      {
+        "nom": "Cuisine pomme",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/270.png",
+        "ressources": "Comptoir de cuisine x3, Extracteur de jus de fruits pomme x1, Saladier Pomdramour x1, Balance de cuisine x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1011,
+    "pokedexId": "841",
+    "nom": "Pomdrapi",
+    "nom_en": "Flapple",
+    "slug": "pomdrapi",
+    "image": "https://www.pokebip.com/pokedex-images/300/841.png?v=1.0",
+    "materiaux": [
+      "Fertilisation",
+      "Vol"
+    ],
+    "evenement": "Des pommes pour Verpom (16 novembre - 1er décembre 2026)",
+    "habitats": [
+      {
+        "nom": "Cuisine pomme",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/270.png",
+        "ressources": "Comptoir de cuisine x3, Extracteur de jus de fruits pomme x1, Saladier Pomdramour x1, Balance de cuisine x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1012,
+    "pokedexId": "842",
+    "nom": "Dratatin",
+    "nom_en": "Appletun",
+    "slug": "dratatin",
+    "image": "https://www.pokebip.com/pokedex-images/300/842.png?v=1.0",
+    "materiaux": [
+      "Fertilisation",
+      "Broyage"
+    ],
+    "evenement": "Des pommes pour Verpom (16 novembre - 1er décembre 2026)",
+    "habitats": [
+      {
+        "nom": "Coin tarte aux pommes sucrée",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/269.png",
+        "ressources": "Tarte aux pommes x1, Siège (au choix) x1, Table (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1013,
+    "pokedexId": "1011",
+    "nom": "Pomdramour",
+    "nom_en": "Dipplin",
+    "slug": "pomdramour",
+    "image": "https://www.pokebip.com/pokedex-images/300/1011.png?v=1.0",
+    "materiaux": [
+      "Fertilisation",
+      "Recyclage"
+    ],
+    "evenement": "Des pommes pour Verpom (16 novembre - 1er décembre 2026)",
+    "habitats": [
+      {
+        "nom": "Montagne de pommes",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/268.png",
+        "ressources": "Panier de cueillette x1, Arbre à Pommes Nectar (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1014,
+    "pokedexId": "1019",
+    "nom": "Pomdorochi",
+    "nom_en": "Hydrapple",
+    "slug": "pomdorochi",
+    "image": "https://www.pokebip.com/pokedex-images/300/1019.png?v=1.0",
+    "materiaux": [
+      "Troc",
+      "Recyclage"
+    ],
+    "evenement": "Des pommes pour Verpom (16 novembre - 1er décembre 2026)",
+    "habitats": [
+      {
+        "nom": "Montagne de pommes",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/268.png",
+        "ressources": "Panier de cueillette x1, Arbre à Pommes Nectar (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false
+  },
+  {
+    "id": 1015,
+    "pokedexId": "225",
+    "nom": "Cadoizo",
+    "nom_en": "Delibird",
+    "slug": "cadoizo",
+    "image": "https://www.pokebip.com/pokedex-images/300/225.png?v=1.0",
     "materiaux": [],
-    "evenement": "Nouvel événement (à partir du 12 août 2026)",
+    "evenement": "Les cadeaux de Cadoizo (11 décembre 2026 - 10 janvier 2027)",
     "habitats": [],
     "trouve": false
   }
