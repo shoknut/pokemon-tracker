@@ -232,7 +232,7 @@
       gap: .65rem;
       align-items: center;
     }
-    .search-wrap { flex: 1; min-width: 200px; position: relative; }
+    .search-wrap { flex: 1; min-width: 280px; position: relative; }
     .search-wrap svg {
       position: absolute; left: .9rem; top: 50%;
       transform: translateY(-50%);
@@ -273,6 +273,78 @@
       transition: border-color .2s;
     }
     select:focus { border-color: var(--green); }
+
+    /* Multiselect à cases à cocher (filtres spécialités / zones / habitats) */
+    .ms { position: relative; flex: 1 1 180px; min-width: 160px; max-width: 240px; }
+    .ms-btn {
+      width: 100%;
+      display: flex; align-items: center; gap: .4rem;
+      padding: .65rem 1rem;
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      color: var(--text);
+      font-family: inherit;
+      font-size: .9rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
+      transition: border-color .2s;
+      text-align: left;
+    }
+    .ms-btn:focus-visible, .ms.open .ms-btn { border-color: var(--green); outline: none; }
+    .ms.active .ms-btn { border-color: var(--green); color: var(--green-dark); }
+    .ms-label { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .ms-count {
+      background: var(--green); color: white;
+      border-radius: 99px; padding: 0 .45rem;
+      font-size: .72rem; font-weight: 900; line-height: 1.5;
+    }
+    .ms-count:empty { display: none; }
+    .ms-caret { font-size: .7rem; color: var(--muted); transition: transform .2s; }
+    .ms.open .ms-caret { transform: rotate(180deg); }
+    .ms-panel {
+      display: none;
+      position: absolute; top: calc(100% + .35rem); left: 0; z-index: 50;
+      min-width: 100%; width: max-content;
+      max-width: min(340px, calc(100vw - 2rem));
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-md);
+      padding: .4rem;
+    }
+    .ms.open .ms-panel { display: block; }
+    .ms.align-right .ms-panel { left: auto; right: 0; }
+    .ms-filter {
+      width: 100%; margin-bottom: .3rem;
+      padding: .45rem .7rem;
+      border: 2px solid var(--border); border-radius: var(--radius-sm);
+      font-family: inherit; font-size: .82rem; font-weight: 700; color: var(--text);
+      outline: none;
+    }
+    .ms-filter:focus { border-color: var(--green); }
+    .ms-options { max-height: 280px; overflow-y: auto; }
+    .ms-option {
+      display: flex; align-items: center; gap: .5rem;
+      padding: .4rem .5rem;
+      border-radius: var(--radius-sm);
+      font-size: .85rem; font-weight: 700; color: var(--text2);
+      cursor: pointer;
+    }
+    .ms-option:hover { background: var(--bg2); }
+    .ms-option input { width: 16px; height: 16px; accent-color: var(--green); cursor: pointer; flex-shrink: 0; }
+    .ms-empty { padding: .5rem; font-size: .8rem; color: var(--muted); font-weight: 700; }
+    .ms-footer {
+      display: flex; justify-content: flex-end;
+      border-top: 2px solid var(--border); margin-top: .3rem; padding-top: .3rem;
+    }
+    .ms-clear {
+      background: none; border: none; cursor: pointer;
+      font-family: inherit; font-size: .8rem; font-weight: 800; color: var(--green-dark);
+      padding: .3rem .5rem; border-radius: var(--radius-sm);
+    }
+    .ms-clear:hover { background: var(--bg2); }
 
     .btn-group { display: flex; gap: .4rem; }
     .btn-filter {
@@ -799,9 +871,12 @@
       .grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: .75rem; padding: 0 1rem; }
       .controls { padding: 0 1rem; gap: .5rem; }
       .filter-row { gap: .5rem; }
-      #filter-mat    { flex: 1; min-width: 120px; font-size: .82rem; padding: .55rem .7rem; }
-      #filter-zone   { flex: 1; min-width: 110px; font-size: .82rem; padding: .55rem .7rem; }
-      #filter-habitat{ flex: 1 1 100%; min-width: 110px; font-size: .82rem; padding: .55rem .7rem; }
+      #filter-mat    { flex: 1; min-width: 120px; }
+      #filter-zone   { flex: 1; min-width: 110px; }
+      #filter-habitat{ flex: 1 1 100%; min-width: 110px; }
+      .search-wrap { flex: 1 1 100%; min-width: 0; }
+      .ms { max-width: none; }
+      .ms-btn { font-size: .82rem; padding: .55rem .7rem; }
       header { padding: .75rem 1rem 1rem; }
       .header-logo { height: 44px; }
       .modal-overlay { align-items: flex-end; padding: 0; }
@@ -1044,9 +1119,9 @@
       </svg>
       <input type="search" id="search" placeholder="Chercher un Pokémon…" />
     </div>
-    <select id="filter-mat"><option value="">Toutes les spécialités</option></select>
-    <select id="filter-zone"><option value="">Toutes les zones</option></select>
-    <select id="filter-habitat"><option value="">Tous les habitats</option></select>
+    <div class="ms" id="filter-mat"></div>
+    <div class="ms" id="filter-zone"></div>
+    <div class="ms" id="filter-habitat"></div>
     <div class="btn-group">
       <button class="btn-filter active" data-status="all">Tous</button>
       <button class="btn-filter" data-status="found">✓ Trouvés</button>
@@ -1145,7 +1220,9 @@
 
   let pokemons = [], progress = {}, currentUser = null;
   let currentTab = 'main';
-  let filterStatus = 'all', filterMat = '', filterZone = '', filterHabitat = '', searchQuery = '', saveTimer = null;
+  let filterStatus = 'all', searchQuery = '', saveTimer = null;
+  // Filtres multiples : un Pokémon passe s'il correspond à au moins une valeur cochée
+  const filterMat = new Set(), filterZone = new Set(), filterHabitat = new Set();
   // Charger la langue sauvegardée (localStorage)
   let lang = localStorage.getItem('pokopia_lang') || 'fr';
 
@@ -1163,6 +1240,7 @@
     fr: {
       search_placeholder:"Chercher un Pokémon…", all_specialities:"Toutes les spécialités",
       all_zones:"Toutes les zones", all_habitats:"Tous les habitats",
+      ms_filter:"Filtrer la liste…", ms_clear:"Tout décocher", ms_empty:"Aucun résultat",
       btn_all:"Tous", btn_found:"✓ Trouvés", btn_missing:"✗ Manquants",
       found_count:"Trouvés", logout:"Déconnexion", login:"🔑 Se connecter", skip:"Continuer sans compte", tab_main:"Principaux", tab_event:"Événements", tab_dlc:"Fonds Bulleux", tab_dlc2:"Déclic déco",
       specialities_title:"⚙️ Spécialités", habitats_title:"🏕️ Habitats",
@@ -1176,6 +1254,7 @@
     en: {
       search_placeholder:"Search a Pokémon…", all_specialities:"All specialities",
       all_zones:"All zones", all_habitats:"All habitats",
+      ms_filter:"Filter the list…", ms_clear:"Clear all", ms_empty:"No results",
       btn_all:"All", btn_found:"✓ Found", btn_missing:"✗ Missing",
       found_count:"Found", logout:"Logout", login:"🔑 Sign in", skip:"Continue without account", tab_main:"Main", tab_event:"Events", tab_dlc:"Bubbly Basin", tab_dlc2:"Dazzling Decorations",
       specialities_title:"⚙️ Specialities", habitats_title:"🏕️ Habitats",
@@ -1188,12 +1267,105 @@
     }
   };
 
+  // ── MULTISELECT À CASES À COCHER (spécialités / zones / habitats) ──
+  const MS = {
+    'filter-mat':     { selected: filterMat,     values: [], tr: fr => tSpec(fr),    allKey: 'all_specialities', search: false },
+    'filter-zone':    { selected: filterZone,    values: [], tr: fr => tZone(fr),    allKey: 'all_zones',        search: false },
+    'filter-habitat': { selected: filterHabitat, values: [], tr: fr => tHabitat(fr), allKey: 'all_habitats',     search: true  },
+  };
+  const escHtml = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+
+  function msBuild(id) {
+    const el = document.getElementById(id), cfg = MS[id];
+    el.innerHTML = `
+      <button type="button" class="ms-btn" aria-haspopup="listbox" aria-expanded="false">
+        <span class="ms-label"></span><span class="ms-count"></span><span class="ms-caret">▼</span>
+      </button>
+      <div class="ms-panel">
+        ${cfg.search ? '<input type="text" class="ms-filter" autocomplete="off" />' : ''}
+        <div class="ms-options" role="listbox" aria-multiselectable="true"></div>
+        <div class="ms-footer"><button type="button" class="ms-clear"></button></div>
+      </div>`;
+    el.querySelector('.ms-btn').addEventListener('click', () => msToggle(id));
+    el.querySelector('.ms-options').addEventListener('change', e => {
+      const v = e.target.value;
+      if (e.target.checked) cfg.selected.add(v); else cfg.selected.delete(v);
+      msUpdateLabel(id); render();
+    });
+    el.querySelector('.ms-clear').addEventListener('click', () => {
+      cfg.selected.clear(); msRenderOptions(id); msUpdateLabel(id); render();
+    });
+    const f = el.querySelector('.ms-filter');
+    if (f) f.addEventListener('input', () => msRenderOptions(id));
+  }
+
+  function msRenderOptions(id) {
+    const el = document.getElementById(id), cfg = MS[id];
+    const f = el.querySelector('.ms-filter');
+    const q = f ? f.value.trim().toLowerCase() : '';
+    const vals = cfg.values.filter(v => !q || cfg.tr(v).toLowerCase().includes(q) || v.toLowerCase().includes(q));
+    el.querySelector('.ms-options').innerHTML = vals.length
+      ? vals.map(v => `<label class="ms-option"><input type="checkbox" value="${escHtml(v)}" ${cfg.selected.has(v) ? 'checked' : ''}><span>${escHtml(cfg.tr(v))}</span></label>`).join('')
+      : `<div class="ms-empty">${T[lang].ms_empty}</div>`;
+  }
+
+  function msUpdateLabel(id) {
+    const el = document.getElementById(id), cfg = MS[id];
+    const sel = cfg.values.filter(v => cfg.selected.has(v));
+    el.querySelector('.ms-label').textContent = sel.length ? sel.map(cfg.tr).join(', ') : T[lang][cfg.allKey];
+    el.querySelector('.ms-count').textContent = sel.length > 1 ? sel.length : '';
+    el.classList.toggle('active', sel.length > 0);
+  }
+
+  // Remplit la liste ; les valeurs cochées qui n'existent plus sont retirées
+  function msSetValues(id, values) {
+    const cfg = MS[id];
+    cfg.values = values;
+    for (const v of [...cfg.selected]) if (!values.includes(v)) cfg.selected.delete(v);
+    msRenderOptions(id); msUpdateLabel(id);
+  }
+
+  function msApplyLang() {
+    for (const id in MS) {
+      const el = document.getElementById(id);
+      el.querySelector('.ms-clear').textContent = T[lang].ms_clear;
+      const f = el.querySelector('.ms-filter');
+      if (f) f.placeholder = T[lang].ms_filter;
+      msRenderOptions(id); msUpdateLabel(id);
+    }
+  }
+
+  function msClose(except) {
+    for (const id in MS) {
+      if (id === except) continue;
+      const el = document.getElementById(id);
+      el.classList.remove('open');
+      el.querySelector('.ms-btn').setAttribute('aria-expanded', 'false');
+    }
+  }
+
+  function msToggle(id) {
+    const el = document.getElementById(id);
+    const open = !el.classList.contains('open');
+    msClose(id);
+    el.classList.toggle('open', open);
+    el.querySelector('.ms-btn').setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    // Ouvre vers la gauche si le panneau dépasse de l'écran à droite
+    el.classList.remove('align-right');
+    if (el.querySelector('.ms-panel').getBoundingClientRect().right > window.innerWidth - 8) el.classList.add('align-right');
+    const f = el.querySelector('.ms-filter');
+    if (f) f.focus();
+  }
+
+  Object.keys(MS).forEach(msBuild);
+  msApplyLang();
+  document.addEventListener('click', e => { if (!e.target.closest('.ms')) msClose(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') msClose(); });
+
   function applyLang() {
     const t = T[lang];
     document.getElementById('search').placeholder             = t.search_placeholder;
-    document.getElementById('filter-mat').options[0].text     = t.all_specialities;
-    document.getElementById('filter-zone').options[0].text    = t.all_zones;
-    document.getElementById('filter-habitat').options[0].text = t.all_habitats;
     document.getElementById('btn-logout').textContent         = t.logout;
     document.getElementById('btn-login-header').textContent    = t.login;
     document.getElementById('btn-skip').textContent             = t.skip;
@@ -1216,15 +1388,7 @@
     if (th) th.textContent = t.habitats_title;
     const tl = document.getElementById('title-likes');
     if (tl) tl.textContent = t.likes_title;
-    ['filter-mat','filter-zone','filter-habitat'].forEach(id => {
-      Array.from(document.getElementById(id).options).forEach((o,i) => {
-        if (!i) return;
-        const fr = o.getAttribute('data-fr') || o.value;
-        if (id==='filter-mat')     o.textContent = tSpec(fr);
-        if (id==='filter-zone')    o.textContent = tZone(fr);
-        if (id==='filter-habitat') o.textContent = tHabitat(fr);
-      });
-    });
+    msApplyLang();
     document.documentElement.lang = lang;
   }
   let modalPokemonId = null;
@@ -1394,10 +1558,8 @@
       document.getElementById('tab-event-count').textContent = eventList.length;
       document.getElementById('tab-dlc-count').textContent   = dlcList.length;
       document.getElementById('tab-dlc2-count').textContent  = dlc2List.length;
-      const allMats = [...new Set(pokemons.flatMap(p => p.materiaux || []))].sort();
-      const sel = document.getElementById('filter-mat');
-      while (sel.options.length > 1) sel.remove(1);
-      allMats.forEach(m => { const o = document.createElement('option'); o.value=m; o.textContent=m; o.setAttribute('data-fr', m); sel.appendChild(o); });
+      const allMats = [...new Set(pokemons.flatMap(p => p.materiaux || []))].sort((a, b) => a.localeCompare(b, 'fr'));
+      msSetValues('filter-mat', allMats);
 
       // Zones
       const allZones = [...new Set(
@@ -1411,9 +1573,7 @@
         if (b === 'Toutes') return -1;
         return a.localeCompare(b, 'fr');
       });
-      const selZone = document.getElementById('filter-zone');
-      while (selZone.options.length > 1) selZone.remove(1);
-      allZones.forEach(z => { const o = document.createElement('option'); o.value=z; o.textContent=z; o.setAttribute('data-fr', z); selZone.appendChild(o); });
+      msSetValues('filter-zone', allZones);
 
       // Habitats
       const allHabitats = [...new Set(
@@ -1422,9 +1582,7 @@
           .map(h => h.nom)
         )
       )].sort((a, b) => a.localeCompare(b, 'fr'));
-      const selHab = document.getElementById('filter-habitat');
-      while (selHab.options.length > 1) selHab.remove(1);
-      allHabitats.forEach(h => { const o = document.createElement('option'); o.value=h; o.textContent=h; o.setAttribute('data-fr', h); selHab.appendChild(o); });
+      msSetValues('filter-habitat', allHabitats);
 
       document.getElementById('total').textContent = pokemons.length;
     }
@@ -1499,19 +1657,20 @@
       if ((p.cat || 'main') !== currentTab) return false;
       const nameToSearch = lang === 'en' ? (p.nom_en || p.nom) : p.nom;
       if (q && !nameToSearch.toLowerCase().includes(q) && !p.nom.toLowerCase().includes(q)) return false;
-      if (filterMat && !(p.materiaux || []).includes(filterMat)) return false;
+      // Filtres multiples : au moins une valeur cochée doit correspondre
+      if (filterMat.size && !(p.materiaux || []).some(m => filterMat.has(m))) return false;
       // Filtre zone
-      if (filterZone) {
+      if (filterZone.size) {
         const hasZone = (p.habitats || []).some(h =>
           typeof h === 'object' && h.zones &&
-          h.zones.split(',').map(z => z.trim()).includes(filterZone)
+          h.zones.split(',').some(z => filterZone.has(z.trim()))
         );
         if (!hasZone) return false;
       }
       // Filtre habitat
-      if (filterHabitat) {
+      if (filterHabitat.size) {
         const hasHab = (p.habitats || []).some(h =>
-          typeof h === 'object' && h.nom === filterHabitat
+          typeof h === 'object' && filterHabitat.has(h.nom)
         );
         if (!hasHab) return false;
       }
@@ -1709,9 +1868,6 @@
   }
 
   document.getElementById('search').addEventListener('input', e => { searchQuery = e.target.value; render(); });
-  document.getElementById('filter-mat').addEventListener('change', e => { filterMat = e.target.value; render(); });
-  document.getElementById('filter-zone').addEventListener('change', e => { filterZone = e.target.value; render(); });
-  document.getElementById('filter-habitat').addEventListener('change', e => { filterHabitat = e.target.value; render(); });
   document.querySelectorAll('.btn-filter').forEach(btn => btn.addEventListener('click', () => {
     document.querySelectorAll('.btn-filter').forEach(b => b.classList.remove('active'));
     btn.classList.add('active');
