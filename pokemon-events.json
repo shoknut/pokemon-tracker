@@ -54,7 +54,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Fleurs épanouies",
+      "Choses ondoyantes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1002,
@@ -153,7 +162,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Fleurs épanouies",
+      "Choses qui tournent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 1003,
@@ -253,7 +271,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses douces",
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses rondes",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 1004,
@@ -310,7 +337,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses qui brillent",
+      "Choses luxueuses",
+      "Choses imitant des aliments",
+      "Choses amusantes à regarder",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 1005,
@@ -367,7 +403,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses en métal",
+      "Choses étranges",
+      "Choses qui brillent",
+      "Choses amusantes à regarder",
+      "Choses ondoyantes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1006,
@@ -424,7 +469,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses liées à la nature",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1007,
@@ -482,7 +536,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses luxueuses",
+      "Choses propres",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 1008,
@@ -539,7 +602,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses à partager",
+      "Récipients",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1009,
@@ -597,7 +669,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses à partager",
+      "Choses qui font du bruit",
+      "Choses âcres"
+    ]
   },
   {
     "id": 1010,
@@ -738,7 +819,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses imitant des aliments",
+      "Fleurs épanouies",
+      "Récipients",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 1011,
@@ -796,7 +886,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses imitant des aliments",
+      "Choses qui guérissent",
+      "Choses pour s'entraîner",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 1012,
@@ -854,7 +953,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses imitant des aliments",
+      "Fleurs épanouies",
+      "Choses amusantes à regarder",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1013,
@@ -912,7 +1020,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses imitant des aliments",
+      "Choses groupées",
+      "Récipients",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1014,
@@ -970,7 +1087,16 @@
         "zones": "Toutes"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses fines",
+      "Choses groupées",
+      "Récipients",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1015,

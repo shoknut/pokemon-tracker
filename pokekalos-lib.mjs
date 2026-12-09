@@ -119,9 +119,51 @@ async function scrapeHabitat(href) {
   return data;
 }
 
-// ── Page Pokémon → spécialités, horaires, météo, habitats ──
+// ── Environnement préféré + préférences (« ce qu'il aime ») ──
+// Fautes de frappe de Pokékalos → orthographe utilisée partout ailleurs
+export const LIKES_FIXES = {
+  'Chose en bois':               'Choses en bois',
+  'Chose en pierre':             'Choses en pierre',
+  'Chose en verre':              'Choses en verre',
+  'Choses amusants à regarder':  'Choses amusantes à regarder',
+  'Choses avec symboles':        'Choses avec des symboles',
+  "Choses pour s'entrainer":     "Choses pour s'entraîner",
+  'Choses propre':               'Choses propres',
+  'Constructiuons':              'Constructions',
+  'Fleur épanouies':             'Fleurs épanouies',
+  'Chaude':                      'Chaud',
+};
+const fixLike = s => LIKES_FIXES[s] || s;
+
+// Les textes « Aucun … connu à ce jour » donnent des valeurs vides.
+function parseLikes($) {
+  let environnement = '';
+  const preferences = [];
+  $('.info-card').each((_, card) => {
+    const title = norm($(card).find('.purple-title').first().text());
+    if (title === 'environnement') {
+      const t = $(card).clone().children('.purple-title').remove().end().text().replace(/\s+/g, ' ').trim();
+      if (t && !/^aucun/i.test(t)) environnement = fixLike(t);
+    } else if (title === 'preferences') {
+      $(card).find('li').each((_, li) => {
+        const t = fixLike($(li).text().replace(/\s+/g, ' ').trim());
+        if (t && !preferences.includes(t)) preferences.push(t);
+      });
+    }
+  });
+  return { environnement, preferences };
+}
+
+export async function scrapeLikes(href) {
+  return parseLikes(cheerio.load(await fetchPage(`${BASE}/${href}`)));
+}
+
+export { scrapeSectionIndex };
+
+// ── Page Pokémon → spécialités, horaires, météo, habitats, préférences ──
 export async function scrapePokemon(href, defaultZone) {
   const $ = cheerio.load(await fetchPage(`${BASE}/${href}`));
+  const { environnement, preferences } = parseLikes($);
 
   const materiaux = [];
   $('.spec-name').each((_, el) => {
@@ -155,7 +197,7 @@ export async function scrapePokemon(href, defaultZone) {
       rarete: b.rarete, zones: parseZones(b.detail, defaultZone), _nom_en: nom_en,
     });
   }
-  return { materiaux, habitats };
+  return { materiaux, habitats, environnement, preferences };
 }
 
 /**
@@ -203,8 +245,10 @@ export async function syncSection({ section, file, idBase, defaultZone, pokemon 
     if (p.habitats?.length && !all) continue;
     process.stdout.write(`  🔎 ${p.nom}... `);
     try {
-      const { materiaux, habitats } = await scrapePokemon(entry.href, defaultZone);
+      const { materiaux, habitats, environnement, preferences } = await scrapePokemon(entry.href, defaultZone);
       if (materiaux.length) p.materiaux = materiaux;
+      if (environnement) p.environnement = environnement;
+      if (preferences.length) p.preferences = preferences;
       p.habitats = habitats.map(({ _nom_en, ...h }) => {
         if (_nom_en) habEn.set(h.nom, _nom_en);
         return h;

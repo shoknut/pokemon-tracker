@@ -604,6 +604,25 @@
       flex-shrink: 0;
     }
 
+    /* Ce qu'il aime */
+    .env-line {
+      font-size: .82rem;
+      font-weight: 700;
+      color: var(--text2);
+      margin-bottom: .5rem;
+    }
+    .env-line strong { color: var(--green-dark); font-weight: 900; }
+    .like-list { display: flex; flex-wrap: wrap; gap: .4rem; }
+    .like-badge {
+      background: rgba(255,120,160,.12);
+      border: 2px solid rgba(255,120,160,.35);
+      color: #a3325a;
+      border-radius: var(--radius-sm);
+      padding: .25rem .65rem;
+      font-size: .8rem;
+      font-weight: 800;
+    }
+
     /* Habitat card */
     .habitat-card {
       background: var(--white);
@@ -1061,6 +1080,10 @@
         <div class="mat-list" id="modal-mats"></div>
       </div>
       <div>
+        <div class="section-title" id="title-likes">💖 Ce qu'il aime</div>
+        <div id="modal-likes"></div>
+      </div>
+      <div>
         <div class="section-title" id="title-habitats">🏕️ Habitats</div>
         <div id="modal-habitats"></div>
       </div>
@@ -1133,6 +1156,8 @@
   function tZone(fr)     { return lang === 'en' ? (TR.zones[fr]        || fr) : fr; }
   function tRarete(fr)   { return lang === 'en' ? (TR.rarete[fr]       || fr) : fr; }
   function tRessource(fr){ return lang === 'en' ? TR.translateRessource(fr)   : fr; }
+  function tPref(fr)     { return lang === 'en' ? ((TR.preferences   || {})[fr] || fr) : fr; }
+  function tEnv(fr)      { return lang === 'en' ? ((TR.environnements || {})[fr] || fr) : fr; }
 
   const T = {
     fr: {
@@ -1141,6 +1166,7 @@
       btn_all:"Tous", btn_found:"✓ Trouvés", btn_missing:"✗ Manquants",
       found_count:"Trouvés", logout:"Déconnexion", login:"🔑 Se connecter", skip:"Continuer sans compte", tab_main:"Principaux", tab_event:"Événements", tab_dlc:"Fonds Bulleux", tab_dlc2:"Déclic déco",
       specialities_title:"⚙️ Spécialités", habitats_title:"🏕️ Habitats",
+      likes_title:"💖 Ce qu'il aime", environment:"Environnement préféré :", no_likes:"Préférences encore inconnues",
       resources:"Ressources :", schedule:"Horaires", weather:"Météo",
       rarity:"Rareté", zone:"Zone",
       mark_found:"Marquer comme trouvé", mark_unfound:"Trouvé ! (cliquer pour annuler)",
@@ -1153,6 +1179,7 @@
       btn_all:"All", btn_found:"✓ Found", btn_missing:"✗ Missing",
       found_count:"Found", logout:"Logout", login:"🔑 Sign in", skip:"Continue without account", tab_main:"Main", tab_event:"Events", tab_dlc:"Bubbly Basin", tab_dlc2:"Dazzling Decorations",
       specialities_title:"⚙️ Specialities", habitats_title:"🏕️ Habitats",
+      likes_title:"💖 Favorites", environment:"Ideal environment:", no_likes:"Favorites not known yet",
       resources:"Resources:", schedule:"Schedule", weather:"Weather",
       rarity:"Rarity", zone:"Zone",
       mark_found:"Mark as found", mark_unfound:"Found! (click to undo)",
@@ -1187,6 +1214,8 @@
     const th = document.getElementById('title-habitats');
     if (ts) ts.textContent = t.specialities_title;
     if (th) th.textContent = t.habitats_title;
+    const tl = document.getElementById('title-likes');
+    if (tl) tl.textContent = t.likes_title;
     ['filter-mat','filter-zone','filter-habitat'].forEach(id => {
       Array.from(document.getElementById(id).options).forEach((o,i) => {
         if (!i) return;
@@ -1632,6 +1661,12 @@
         return `<span class="mat-badge">${img}${tSpec(m)}</span>`;
       }).join('')
       : `<span style="color:var(--muted);font-size:.85rem;font-weight:700">${T[lang].no_speciality}</span>`;
+    const prefs = p.preferences || [];
+    const envHtml = p.environnement
+      ? `<div class="env-line">🌤️ ${T[lang].environment} <strong>${tEnv(p.environnement)}</strong></div>` : '';
+    document.getElementById('modal-likes').innerHTML = (envHtml || prefs.length)
+      ? envHtml + `<div class="like-list">${prefs.map(f => `<span class="like-badge">♥ ${tPref(f)}</span>`).join('')}</div>`
+      : `<span style="color:var(--muted);font-size:.85rem;font-weight:700">${T[lang].no_likes}</span>`;
     const habs = p.habitats || [];
     document.getElementById('modal-habitats').innerHTML = habs.length
       ? habs.map(h => renderHabitat(h)).join('')

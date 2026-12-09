@@ -6,9 +6,20 @@
     "nom_en": "Caterpie",
     "slug": "chenipan",
     "image": "https://www.pokebip.com/pokedex-images/300/10.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Désordre"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses liées à la terre",
+      "Choses imitant des aliments",
+      "Choses âcres"
+    ]
   },
   {
     "id": 3002,
@@ -17,9 +28,20 @@
     "nom_en": "Metapod",
     "slug": "chrysacier",
     "image": "https://www.pokebip.com/pokedex-images/300/11.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Désordre"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses ondoyantes",
+      "Choses carrées",
+      "Choses amères"
+    ]
   },
   {
     "id": 3003,
@@ -28,9 +50,20 @@
     "nom_en": "Butterfree",
     "slug": "papilusion",
     "image": "https://www.pokebip.com/pokedex-images/300/12.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Désordre"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Fleurs épanouies",
+      "Choses mignonnes",
+      "Choses colorées",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 3004,
@@ -39,9 +72,20 @@
     "nom_en": "Doduo",
     "slug": "doduo",
     "image": "https://www.pokebip.com/pokedex-images/300/84.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Recherche"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses à partager",
+      "Choses rondes",
+      "Moyens de transport",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 3005,
@@ -50,9 +94,21 @@
     "nom_en": "Dodrio",
     "slug": "dodrio",
     "image": "https://www.pokebip.com/pokedex-images/300/85.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Recherche",
+      "Vol"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses à partager",
+      "Choses rondes",
+      "Choses groupées",
+      "Choses épicées"
+    ]
   },
   {
     "id": 3006,
@@ -61,9 +117,20 @@
     "nom_en": "Snubbull",
     "slug": "snubbull",
     "image": "https://www.pokebip.com/pokedex-images/300/209.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Recherche"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses colorées",
+      "Choses en tissu",
+      "Récipients",
+      "Lieux pour jouer",
+      "Choses épicées"
+    ]
   },
   {
     "id": 3007,
@@ -83,9 +150,20 @@
     "nom_en": "Skitty",
     "slug": "skitty",
     "image": "https://www.pokebip.com/pokedex-images/300/300.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Animation"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses ondoyantes",
+      "Choses qui tournent",
+      "Choses qui font du bruit",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 3009,
@@ -94,9 +172,21 @@
     "nom_en": "Delcatty",
     "slug": "delcatty",
     "image": "https://www.pokebip.com/pokedex-images/300/301.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Recherche",
+      "Animation"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses imitant des aliments",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 3010,
@@ -105,9 +195,20 @@
     "nom_en": "Turtwig",
     "slug": "tortipouss",
     "image": "https://www.pokebip.com/pokedex-images/300/387.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Fertilisation"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Choses en pierre",
+      "Choses âcres"
+    ]
   },
   {
     "id": 3011,
@@ -116,9 +217,21 @@
     "nom_en": "Grotle",
     "slug": "boskara",
     "image": "https://www.pokebip.com/pokedex-images/300/388.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Fertilisation",
+      "Broyage"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Choses en pierre",
+      "Choses amères"
+    ]
   },
   {
     "id": 3012,
@@ -138,9 +251,21 @@
     "nom_en": "Cresselia",
     "slug": "cresselia",
     "image": "https://www.pokebip.com/pokedex-images/300/488.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Animation",
+      "Rangement"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses étranges",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses avec du texte",
+      "Choses avec des symboles",
+      "Choses âcres"
+    ]
   },
   {
     "id": 3014,
@@ -149,9 +274,20 @@
     "nom_en": "Petilil",
     "slug": "chlorobule",
     "image": "https://www.pokebip.com/pokedex-images/300/548.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Fertilisation"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 3015,
@@ -160,9 +296,21 @@
     "nom_en": "Lilligant",
     "slug": "fragilady",
     "image": "https://www.pokebip.com/pokedex-images/300/549.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Fertilisation",
+      "Troc"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses liées à la terre",
+      "Choses luxueuses",
+      "Choses propres",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 3016,
@@ -171,9 +319,20 @@
     "nom_en": "Fennekin",
     "slug": "feunnec",
     "image": "https://www.pokebip.com/pokedex-images/300/653.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Combustion"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses mignonnes",
+      "Choses fines",
+      "Choses en bois",
+      "Lieux pour jouer",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 3017,
@@ -182,9 +341,21 @@
     "nom_en": "Braixen",
     "slug": "roussil",
     "image": "https://www.pokebip.com/pokedex-images/300/654.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Troc",
+      "Combustion"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses étranges",
+      "Choses fines",
+      "Choses en bois",
+      "Récipients",
+      "Choses épicées"
+    ]
   },
   {
     "id": 3018,
@@ -226,9 +397,20 @@
     "nom_en": "Milcery",
     "slug": "cremy",
     "image": "https://www.pokebip.com/pokedex-images/300/868.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Désordre"
+    ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses douces",
+      "Choses qui brillent",
+      "Choses imitant des aliments",
+      "Choses en verre",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 3022,
@@ -239,6 +421,15 @@
     "image": "https://www.pokebip.com/pokedex-images/300/869.png?v=1.0",
     "materiaux": [],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses luxueuses",
+      "Choses à partager",
+      "Choses qui brillent",
+      "Choses avec des symboles",
+      "Choses sucrées"
+    ]
   }
 ]

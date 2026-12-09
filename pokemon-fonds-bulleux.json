@@ -96,7 +96,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses qui brillent",
+      "Choses rondes",
+      "Choses dures",
+      "Récipients",
+      "Choses amères"
+    ]
   },
   {
     "id": 2002,
@@ -153,7 +162,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Frais",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses qui brillent",
+      "Choses rondes",
+      "Choses pointues",
+      "Récipients",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2003,
@@ -209,7 +227,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses fines",
+      "Choses qui tournent",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2004,
@@ -266,7 +293,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses fines",
+      "Choses qui tournent",
+      "Choses liées à la mer",
+      "Choses pointues",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2005,
@@ -365,7 +401,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses fines",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Choses liées au vent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2006,
@@ -409,7 +454,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses étranges",
+      "Choses qui tournent",
+      "Choses colorées",
+      "Choses pointues",
+      "Choses amères"
+    ]
   },
   {
     "id": 2007,
@@ -466,7 +520,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amères",
+      "Choses colorées",
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses liées à l'eau",
+      "Choses qui tournent"
+    ]
   },
   {
     "id": 2008,
@@ -606,7 +669,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Choses ondoyantes",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2009,
@@ -705,7 +777,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses fines",
+      "Choses en tissu",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2010,
@@ -804,7 +885,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses luxueuses",
+      "Choses liées au vent",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2011,
@@ -860,7 +950,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses électriques",
+      "Choses ondoyantes",
+      "Choses en verre",
+      "Choses qui brillent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2012,
@@ -917,7 +1016,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses épicées",
+      "Choses liées à l'eau",
+      "Choses ondoyantes",
+      "Choses propres"
+    ]
   },
   {
     "id": 2013,
@@ -1015,7 +1123,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses en pierre",
+      "Choses liées à la nature",
+      "Choses en verre",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2014,
@@ -1113,7 +1230,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la terre",
+      "Choses douces",
+      "Lieux pour jouer",
+      "Choses en pierre",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2015,
@@ -1212,7 +1338,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la terre",
+      "Choses douces",
+      "Constructions",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2016,
@@ -1311,7 +1446,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la terre",
+      "Choses douces",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2017,
@@ -1367,7 +1511,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses liées à la mer",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2018,
@@ -1424,7 +1577,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses liées à la mer",
+      "Choses avec des symboles",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2019,
@@ -1564,7 +1726,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la terre",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses fines",
+      "Choses amères"
+    ]
   },
   {
     "id": 2020,
@@ -1621,7 +1792,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses liées à l'eau",
+      "Choses liées à la terre",
+      "Choses ondoyantes"
+    ]
   },
   {
     "id": 2021,
@@ -1719,7 +1899,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses liées à la nature",
+      "Lieux pour jouer",
+      "Choses amères"
+    ]
   },
   {
     "id": 2022,
@@ -1776,7 +1965,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses qui guérissent",
+      "Choses luxueuses",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2023,
@@ -1916,7 +2114,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses à partager",
+      "Lieux pour jouer",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2024,
@@ -2015,7 +2222,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses douces",
+      "Choses qui tournent",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2025,
@@ -2072,7 +2288,16 @@
         "zones": "Terrassec"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses douces",
+      "Choses qui tournent",
+      "Choses qui guérissent",
+      "Choses propres",
+      "Choses épicées"
+    ]
   },
   {
     "id": 2026,
@@ -2170,7 +2395,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses colorées",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses en tissu",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2027,
@@ -2269,7 +2503,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses colorées",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses à partager",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2028,
@@ -2368,7 +2611,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses inquiétantes",
+      "Choses liées à la mer",
+      "Choses amusantes à regarder",
+      "Choses en tissu",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2029,
@@ -2425,7 +2677,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses inquiétantes",
+      "Choses liées à la mer",
+      "Moyens de transport",
+      "Choses luxueuses",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2030,
@@ -2482,7 +2743,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses acidulées",
+      "Choses colorées",
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses qui guérissent"
+    ]
   },
   {
     "id": 2031,
@@ -2581,7 +2851,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses électriques",
+      "Choses carrées",
+      "Choses douces",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2032,
@@ -2638,7 +2917,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses colorées",
+      "Choses qui tournent",
+      "Choses qui font du bruit",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2033,
@@ -2695,7 +2983,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses colorées",
+      "Choses inquiétantes",
+      "Choses avec du texte",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2034,
@@ -2794,7 +3091,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Lieux pour jouer",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Choses qui brillent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2035,
@@ -2851,7 +3157,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Choses qui font du bruit",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2036,
@@ -2908,7 +3223,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses qui font du bruit",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 2037,
@@ -2964,7 +3288,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Déchets",
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses colorées",
+      "Choses qui brillent",
+      "Choses amères"
+    ]
   },
   {
     "id": 2038,
@@ -3021,7 +3354,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Déchets",
+      "Choses liées à l'eau",
+      "Choses pointues",
+      "Choses colorées",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2039,
@@ -3077,7 +3419,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées à l'eau",
+      "Choses à partager",
+      "Déchets",
+      "Choses liées à la mer",
+      "Choses amères"
+    ]
   },
   {
     "id": 2040,
@@ -3176,7 +3527,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées à l'eau",
+      "Choses qui guérissent",
+      "Choses pour s'entraîner",
+      "Choses luxueuses",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2041,
@@ -3233,7 +3593,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses étranges",
+      "Choses colorées",
+      "Choses dures",
+      "Choses amusantes à regarder",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2042,
@@ -3290,7 +3659,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses avec des symboles",
+      "Choses inquiétantes",
+      "Choses liées à la mer",
+      "Choses liées à la nature",
+      "Choses ondoyantes"
+    ]
   },
   {
     "id": 2043,
@@ -3342,7 +3720,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses dures",
+      "Choses rondes",
+      "Choses liées à la nature",
+      "Choses en tissu",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2044,
@@ -3395,7 +3782,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses dures",
+      "Choses rondes",
+      "Choses en pierre",
+      "Choses pour s'entraîner",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 2045,
@@ -3451,7 +3847,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses électriques",
+      "Choses rondes",
+      "Choses pointues",
+      "Choses amusantes à regarder",
+      "Choses liées à la mer",
+      "Choses amères"
+    ]
   },
   {
     "id": 2046,
@@ -3507,7 +3912,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses groupées",
+      "Choses fines",
+      "Choses à partager",
+      "Choses liées à la terre",
+      "Choses âcres"
+    ]
   },
   {
     "id": 2047,
@@ -3564,7 +3978,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses groupées",
+      "Choses fines",
+      "Choses à partager",
+      "Choses en pierre",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2048,
@@ -3617,7 +4040,16 @@
         "zones": "Fonds-Bulleux"
       }
     ],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Frais",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses douces",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Moyens de transport",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2049,
@@ -3630,7 +4062,16 @@
       "Troc"
     ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses acidulées",
+      "Choses douces",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses mignonnes",
+      "Choses rondes"
+    ]
   },
   {
     "id": 2050,
@@ -3644,6 +4085,15 @@
       "Animation"
     ],
     "habitats": [],
-    "trouve": false
+    "trouve": false,
+    "environnement": "Frais",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses liées à la mer",
+      "Choses qui guérissent",
+      "Choses qui font du bruit",
+      "Choses amères"
+    ]
   }
 ]

@@ -95,7 +95,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bulbasaur"
+    "nom_en": "Bulbasaur",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses liées à l'eau",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 2,
@@ -193,7 +202,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ivysaur"
+    "nom_en": "Ivysaur",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses douces",
+      "Choses mignonnes",
+      "Fleurs épanouies",
+      "Choses colorées",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 3,
@@ -292,7 +310,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Venusaur"
+    "nom_en": "Venusaur",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses douces",
+      "Choses mignonnes",
+      "Fleurs épanouies",
+      "Choses luxueuses",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 4,
@@ -344,7 +371,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Charmander"
+    "nom_en": "Charmander",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en bois",
+      "Choses dures",
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 5,
@@ -396,7 +432,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Charmeleon"
+    "nom_en": "Charmeleon",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en bois",
+      "Choses dures",
+      "Choses pour s'entraîner",
+      "Moyens de transport",
+      "Choses épicées"
+    ]
   },
   {
     "id": 6,
@@ -487,7 +532,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Charizard"
+    "nom_en": "Charizard",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses pour s'entraîner",
+      "Choses luxueuses",
+      "Choses épicées"
+    ]
   },
   {
     "id": 7,
@@ -585,7 +639,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Squirtle"
+    "nom_en": "Squirtle",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Choses mignonnes",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 8,
@@ -641,7 +704,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Wartortle"
+    "nom_en": "Wartortle",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Choses pour s'entraîner",
+      "Choses dures",
+      "Choses épicées"
+    ]
   },
   {
     "id": 9,
@@ -740,7 +812,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Blastoise"
+    "nom_en": "Blastoise",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Choses pour s'entraîner",
+      "Choses luxueuses",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 10,
@@ -831,7 +912,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pidgey"
+    "nom_en": "Pidgey",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses amusantes à regarder",
+      "Choses liées à la nature",
+      "Lieux pour jouer",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 11,
@@ -922,7 +1012,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pidgeotto"
+    "nom_en": "Pidgeotto",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses amusantes à regarder",
+      "Choses liées à la nature",
+      "Choses imitant des aliments",
+      "Choses épicées"
+    ]
   },
   {
     "id": 12,
@@ -975,7 +1074,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pidgeot"
+    "nom_en": "Pidgeot",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses douces",
+      "Choses en bois",
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 13,
@@ -1019,7 +1127,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Oddish"
+    "nom_en": "Oddish",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées à la terre",
+      "Choses douces",
+      "Fleurs épanouies",
+      "Choses liées à l'eau",
+      "Choses amères"
+    ]
   },
   {
     "id": 14,
@@ -1075,7 +1192,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gloom"
+    "nom_en": "Gloom",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées à la terre",
+      "Choses douces",
+      "Fleurs épanouies",
+      "Déchets",
+      "Choses âcres"
+    ]
   },
   {
     "id": 15,
@@ -1132,7 +1258,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vileplume"
+    "nom_en": "Vileplume",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses colorées",
+      "Choses douces",
+      "Choses liées à la nature",
+      "Choses liées à la terre",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 16,
@@ -1189,7 +1324,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bellossom"
+    "nom_en": "Bellossom",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Lieux pour jouer",
+      "Choses mignonnes",
+      "Choses qui font du bruit",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 17,
@@ -1287,7 +1431,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Paras"
+    "nom_en": "Paras",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses liées à la terre",
+      "Choses imitant des aliments",
+      "Choses amères"
+    ]
   },
   {
     "id": 18,
@@ -1385,7 +1538,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Parasect"
+    "nom_en": "Parasect",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses liées à la terre",
+      "Choses imitant des aliments",
+      "Choses amères"
+    ]
   },
   {
     "id": 19,
@@ -1459,7 +1621,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Venonat"
+    "nom_en": "Venonat",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses difficiles",
+      "Choses avec du texte",
+      "Choses amères"
+    ]
   },
   {
     "id": 20,
@@ -1533,7 +1704,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Venomoth"
+    "nom_en": "Venomoth",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses liées au vent",
+      "Fleurs épanouies",
+      "Choses amères"
+    ]
   },
   {
     "id": 21,
@@ -1590,7 +1770,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bellsprout"
+    "nom_en": "Bellsprout",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Fleurs épanouies",
+      "Choses âcres"
+    ]
   },
   {
     "id": 22,
@@ -1689,7 +1878,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Weepinbell"
+    "nom_en": "Weepinbell",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à la terre",
+      "Choses colorées",
+      "Fleurs épanouies",
+      "Choses amères"
+    ]
   },
   {
     "id": 23,
@@ -1788,7 +1986,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Victreebel"
+    "nom_en": "Victreebel",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses colorées",
+      "Choses en bois",
+      "Choses liées à la nature",
+      "Choses liées à la terre",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 24,
@@ -1845,7 +2052,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Slowpoke"
+    "nom_en": "Slowpoke",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses étranges",
+      "Choses douces",
+      "Choses qui guérissent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 25,
@@ -1986,7 +2202,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Slowbro"
+    "nom_en": "Slowbro",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses étranges",
+      "Choses à partager",
+      "Choses qui guérissent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 26,
@@ -2127,7 +2352,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Slowking"
+    "nom_en": "Slowking",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses étranges",
+      "Choses à partager",
+      "Choses qui guérissent",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 27,
@@ -2183,7 +2417,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magnemite"
+    "nom_en": "Magnemite",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en métal",
+      "Choses qui brillent",
+      "Choses dures",
+      "Choses à partager",
+      "Choses amères"
+    ]
   },
   {
     "id": 28,
@@ -2281,7 +2524,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magneton"
+    "nom_en": "Magneton",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses amères",
+      "Choses électriques",
+      "Choses en métal",
+      "Choses groupées",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 29,
@@ -2380,7 +2632,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magnezone"
+    "nom_en": "Magnezone",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amères",
+      "Choses dures",
+      "Choses électriques",
+      "Choses en métal",
+      "Choses groupées",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 30,
@@ -2437,7 +2698,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Onix"
+    "nom_en": "Onix",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses en pierre",
+      "Choses liées à la terre",
+      "Choses carrées",
+      "Choses fines",
+      "Choses pour s'entraîner",
+      "Choses âcres"
+    ]
   },
   {
     "id": 31,
@@ -2494,7 +2764,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Steelix"
+    "nom_en": "Steelix",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses acidulées",
+      "Choses dures",
+      "Choses en métal",
+      "Choses en pierre",
+      "Choses fines",
+      "Choses liées à la terre"
+    ]
   },
   {
     "id": 32,
@@ -2550,7 +2829,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cubone"
+    "nom_en": "Cubone",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la nature",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses fines",
+      "Choses à partager",
+      "Choses amères"
+    ]
   },
   {
     "id": 33,
@@ -2606,7 +2894,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Marowak"
+    "nom_en": "Marowak",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la terre",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses fines",
+      "Choses luxueuses",
+      "Choses âcres"
+    ]
   },
   {
     "id": 34,
@@ -2662,7 +2959,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tyrogue"
+    "nom_en": "Tyrogue",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses en tissu",
+      "Choses en pierre",
+      "Choses rondes",
+      "Choses épicées"
+    ]
   },
   {
     "id": 35,
@@ -2718,7 +3024,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Hitmonlee"
+    "nom_en": "Hitmonlee",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses en tissu",
+      "Choses en pierre",
+      "Choses rondes",
+      "Choses épicées"
+    ]
   },
   {
     "id": 36,
@@ -2774,7 +3089,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Hitmonchan"
+    "nom_en": "Hitmonchan",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses en tissu",
+      "Choses en pierre",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 37,
@@ -2830,7 +3154,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Hitmontop"
+    "nom_en": "Hitmontop",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses en tissu",
+      "Choses en pierre",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 38,
@@ -2886,7 +3219,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Koffing"
+    "nom_en": "Koffing",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses difficiles",
+      "Choses douces",
+      "Choses groupées",
+      "Choses ondoyantes",
+      "Déchets"
+    ]
   },
   {
     "id": 39,
@@ -2984,7 +3326,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Weezing"
+    "nom_en": "Weezing",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses difficiles",
+      "Choses douces",
+      "Choses groupées",
+      "Choses ondoyantes",
+      "Déchets"
+    ]
   },
   {
     "id": 40,
@@ -3041,7 +3392,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tangela"
+    "nom_en": "Tangela",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses fines",
+      "Choses groupées",
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 41,
@@ -3097,7 +3457,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Prof. Tangrowth"
+    "nom_en": "Prof. Tangrowth",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses âcres",
+      "Choses avec du texte",
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses liées à la nature"
+    ]
   },
   {
     "id": 42,
@@ -3153,7 +3522,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Scyther"
+    "nom_en": "Scyther",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 43,
@@ -3209,7 +3587,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Scizor"
+    "nom_en": "Scizor",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en métal",
+      "Choses en bois",
+      "Choses dures",
+      "Choses pour s'entraîner",
+      "Choses amères"
+    ]
   },
   {
     "id": 44,
@@ -3266,7 +3653,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pinsir"
+    "nom_en": "Pinsir",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Fleurs épanouies",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 45,
@@ -3322,7 +3718,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magikarp"
+    "nom_en": "Magikarp",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses à partager",
+      "Moyens de transport",
+      "Choses ondoyantes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 46,
@@ -3378,7 +3783,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gyarados"
+    "nom_en": "Gyarados",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses liées au vent",
+      "Choses propres",
+      "Choses fines",
+      "Choses épicées"
+    ]
   },
   {
     "id": 47,
@@ -3391,7 +3805,11 @@
     ],
     "habitats": [],
     "trouve": false,
-    "nom_en": "Ditto"
+    "nom_en": "Ditto",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Rien"
+    ]
   },
   {
     "id": 48,
@@ -3496,7 +3914,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Hoothoot"
+    "nom_en": "Hoothoot",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses en tissu",
+      "Choses ondoyantes",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 49,
@@ -3572,7 +3999,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Noctowl"
+    "nom_en": "Noctowl",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses avec du texte",
+      "Récipients",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 50,
@@ -3629,7 +4065,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Heracross"
+    "nom_en": "Heracross",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Fleurs épanouies",
+      "Choses imitant des aliments",
+      "Choses pour s'entraîner",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 51,
@@ -3685,7 +4130,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Volbeat"
+    "nom_en": "Volbeat",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses qui brillent",
+      "Choses mignonnes",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 52,
@@ -3741,7 +4195,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Illumise"
+    "nom_en": "Illumise",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses qui brillent",
+      "Choses mignonnes",
+      "Choses à partager",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 53,
@@ -3797,7 +4260,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gulpin"
+    "nom_en": "Gulpin",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses imitant des aliments",
+      "Choses rondes",
+      "Récipients",
+      "Choses colorées",
+      "Choses épicées"
+    ]
   },
   {
     "id": 54,
@@ -3853,7 +4325,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Swalot"
+    "nom_en": "Swalot",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses colorées",
+      "Choses imitant des aliments",
+      "Choses rondes",
+      "Déchets",
+      "Récipients"
+    ]
   },
   {
     "id": 55,
@@ -3901,7 +4382,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cacnea"
+    "nom_en": "Cacnea",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Choses pointues",
+      "Choses épicées"
+    ]
   },
   {
     "id": 56,
@@ -3946,7 +4436,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cacturne"
+    "nom_en": "Cacturne",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses luxueuses",
+      "Choses qui brillent",
+      "Choses pointues",
+      "Choses âcres"
+    ]
   },
   {
     "id": 57,
@@ -4002,7 +4501,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Combee"
+    "nom_en": "Combee",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses groupées",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 58,
@@ -4059,7 +4567,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vespiquen"
+    "nom_en": "Vespiquen",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses groupées",
+      "Choses difficiles",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 59,
@@ -4115,7 +4632,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Shellos (West Sea)"
+    "nom_en": "Shellos (West Sea)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses colorées",
+      "Récipients",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 591,
@@ -4171,7 +4697,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Shellos (East Sea)"
+    "nom_en": "Shellos (East Sea)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses colorées",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 60,
@@ -4228,7 +4763,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gastrodon (West Sea)"
+    "nom_en": "Gastrodon (West Sea)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses colorées",
+      "Récipients",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 601,
@@ -4285,7 +4829,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gastrodon (East Sea)"
+    "nom_en": "Gastrodon (East Sea)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses colorées",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 61,
@@ -4425,7 +4978,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Drifloon"
+    "nom_en": "Drifloon",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Choses liées au vent",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Choses amères"
+    ]
   },
   {
     "id": 62,
@@ -4482,7 +5044,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Drifblim"
+    "nom_en": "Drifblim",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses amères",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses liées au vent",
+      "Choses ondoyantes",
+      "Choses qui tournent"
+    ]
   },
   {
     "id": 63,
@@ -4538,7 +5109,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Drilbur"
+    "nom_en": "Drilbur",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses en pierre",
+      "Choses liées à la nature",
+      "Choses amusantes à regarder",
+      "Choses pointues",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 64,
@@ -4595,7 +5175,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Excadrill"
+    "nom_en": "Excadrill",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses en métal",
+      "Choses pour s'entraîner",
+      "Choses amusantes à regarder",
+      "Choses pointues",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 65,
@@ -4651,7 +5240,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Timburr"
+    "nom_en": "Timburr",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en bois",
+      "Choses fines",
+      "Choses carrées",
+      "Choses épicées"
+    ]
   },
   {
     "id": 66,
@@ -4749,7 +5347,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gurdurr"
+    "nom_en": "Gurdurr",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en métal",
+      "Choses fines",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 67,
@@ -4806,7 +5413,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Conkeldurr"
+    "nom_en": "Conkeldurr",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en pierre",
+      "Choses fines",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 68,
@@ -4904,7 +5520,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Litwick"
+    "nom_en": "Litwick",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Choses liées au feu",
+      "Choses ondoyantes",
+      "Choses carrées",
+      "Choses amères"
+    ]
   },
   {
     "id": 69,
@@ -5002,7 +5627,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lampent"
+    "nom_en": "Lampent",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Choses liées au feu",
+      "Choses ondoyantes",
+      "Récipients",
+      "Choses amères"
+    ]
   },
   {
     "id": 70,
@@ -5058,7 +5692,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Chandelure"
+    "nom_en": "Chandelure",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses liées au feu",
+      "Choses ondoyantes"
+    ]
   },
   {
     "id": 71,
@@ -5156,7 +5799,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Axew"
+    "nom_en": "Axew",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses liées à la terre",
+      "Choses dures",
+      "Choses pointues",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 72,
@@ -5254,7 +5906,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Fraxure"
+    "nom_en": "Fraxure",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses liées à la terre",
+      "Choses pour s'entraîner",
+      "Choses pointues",
+      "Choses épicées"
+    ]
   },
   {
     "id": 73,
@@ -5353,7 +6014,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Haxorus"
+    "nom_en": "Haxorus",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses acidulées",
+      "Choses liées à la terre",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pointues",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 74,
@@ -5435,7 +6105,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Goomy"
+    "nom_en": "Goomy",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses luxueuses",
+      "Choses liées à la nature",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 75,
@@ -5483,7 +6162,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Sliggoo"
+    "nom_en": "Sliggoo",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses luxueuses",
+      "Choses douces",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 76,
@@ -5540,7 +6228,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Goodra"
+    "nom_en": "Goodra",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses acidulées",
+      "Choses liées à l'eau",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Choses propres",
+      "Choses qui guérissent"
+    ]
   },
   {
     "id": 77,
@@ -5597,7 +6294,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cramorant"
+    "nom_en": "Cramorant",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées au vent",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses fines",
+      "Choses imitant des aliments",
+      "Choses amères"
+    ]
   },
   {
     "id": 78,
@@ -5653,7 +6359,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pichu"
+    "nom_en": "Pichu",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Fleurs épanouies",
+      "Choses en tissu",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 79,
@@ -5709,7 +6424,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pikachu"
+    "nom_en": "Pikachu",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses rondes",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 791,
@@ -5765,7 +6489,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pikachu (Pale)"
+    "nom_en": "Pikachu (Pale)",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses avec du texte",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 80,
@@ -5822,7 +6555,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Raichu"
+    "nom_en": "Raichu",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses rondes",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 81,
@@ -5920,7 +6662,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Zubat"
+    "nom_en": "Zubat",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses qui font du bruit",
+      "Choses difficiles",
+      "Choses épicées"
+    ]
   },
   {
     "id": 82,
@@ -5976,7 +6727,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Golbat"
+    "nom_en": "Golbat",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses qui font du bruit",
+      "Choses difficiles",
+      "Choses épicées"
+    ]
   },
   {
     "id": 83,
@@ -6051,7 +6811,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Crobat"
+    "nom_en": "Crobat",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses en bois",
+      "Choses inquiétantes",
+      "Choses liées au vent",
+      "Déchets"
+    ]
   },
   {
     "id": 84,
@@ -6149,7 +6918,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Meowth"
+    "nom_en": "Meowth",
+    "environnement": "Frais",
+    "preferences": [
+      "Récipients",
+      "Choses à partager",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses luxueuses",
+      "Choses épicées"
+    ]
   },
   {
     "id": 85,
@@ -6206,7 +6984,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Persian"
+    "nom_en": "Persian",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses amusantes à regarder",
+      "Choses luxueuses",
+      "Choses qui brillent",
+      "Récipients"
+    ]
   },
   {
     "id": 86,
@@ -6262,7 +7049,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Psyduck"
+    "nom_en": "Psyduck",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses étranges",
+      "Choses difficiles",
+      "Choses qui guérissent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 87,
@@ -6318,7 +7114,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Golduck"
+    "nom_en": "Golduck",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses étranges",
+      "Choses difficiles",
+      "Choses pointues",
+      "Choses âcres"
+    ]
   },
   {
     "id": 88,
@@ -6417,7 +7222,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Growlithe"
+    "nom_en": "Growlithe",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses liées au vent",
+      "Choses avec du texte",
+      "Fleurs épanouies",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 89,
@@ -6516,7 +7330,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Arcanine"
+    "nom_en": "Arcanine",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses avec des symboles",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses liées au feu",
+      "Choses liées au vent"
+    ]
   },
   {
     "id": 90,
@@ -6573,7 +7396,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Farfetch'd"
+    "nom_en": "Farfetch'd",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses en bois",
+      "Choses fines",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 91,
@@ -6629,7 +7461,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Grimer"
+    "nom_en": "Grimer",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses groupées",
+      "Choses inquiétantes",
+      "Choses qui brillent",
+      "Déchets",
+      "Récipients"
+    ]
   },
   {
     "id": 92,
@@ -6685,7 +7526,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Muk"
+    "nom_en": "Muk",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses colorées",
+      "Choses groupées",
+      "Choses inquiétantes",
+      "Choses qui brillent",
+      "Déchets"
+    ]
   },
   {
     "id": 93,
@@ -6730,7 +7580,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gastly"
+    "nom_en": "Gastly",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Déchets",
+      "Récipients",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 94,
@@ -6805,7 +7664,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Haunter"
+    "nom_en": "Haunter",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Déchets",
+      "Choses ondoyantes",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 95,
@@ -6850,7 +7718,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gengar"
+    "nom_en": "Gengar",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses à partager",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses sucrées",
+      "Déchets",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 96,
@@ -6949,7 +7826,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Voltorb"
+    "nom_en": "Voltorb",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses rondes",
+      "Choses colorées",
+      "Choses qui tournent",
+      "Choses amères"
+    ]
   },
   {
     "id": 97,
@@ -7048,7 +7934,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Electrode"
+    "nom_en": "Electrode",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses qui tournent",
+      "Choses rondes",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 98,
@@ -7147,7 +8042,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Exeggcute"
+    "nom_en": "Exeggcute",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses étranges",
+      "Choses groupées",
+      "Choses amusantes à regarder",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 99,
@@ -7246,7 +8150,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Exeggutor"
+    "nom_en": "Exeggutor",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses étranges",
+      "Choses groupées",
+      "Choses amusantes à regarder",
+      "Choses en bois",
+      "Choses âcres"
+    ]
   },
   {
     "id": 100,
@@ -7344,7 +8257,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Happiny"
+    "nom_en": "Happiny",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses en tissu",
+      "Choses qui guérissent",
+      "Choses rondes",
+      "Récipients",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 101,
@@ -7400,7 +8322,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Chansey"
+    "nom_en": "Chansey",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses douces",
+      "Choses en tissu",
+      "Choses qui guérissent",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 102,
@@ -7457,7 +8388,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Blissey"
+    "nom_en": "Blissey",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses douces",
+      "Choses en tissu",
+      "Choses qui guérissent",
+      "Choses rondes"
+    ]
   },
   {
     "id": 103,
@@ -7513,7 +8453,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Elekid"
+    "nom_en": "Elekid",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Choses qui tournent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 104,
@@ -7611,7 +8560,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Electabuzz"
+    "nom_en": "Electabuzz",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses liées au feu",
+      "Choses pointues",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 105,
@@ -7710,7 +8668,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Electivire"
+    "nom_en": "Electivire",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses dures",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses liées au feu",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 106,
@@ -7766,7 +8733,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lapras"
+    "nom_en": "Lapras",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses amusantes à regarder",
+      "Choses qui guérissent",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 107,
@@ -7864,7 +8840,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Munchlax"
+    "nom_en": "Munchlax",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses à partager",
+      "Choses âcres",
+      "Choses douces",
+      "Choses imitant des aliments",
+      "Choses liées à la nature",
+      "Choses ondoyantes"
+    ]
   },
   {
     "id": 108,
@@ -7963,7 +8948,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Snorlax"
+    "nom_en": "Snorlax",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses âcres",
+      "Choses douces",
+      "Choses en tissu",
+      "Choses imitant des aliments",
+      "Choses ondoyantes",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 109,
@@ -8019,7 +9013,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Spinarak"
+    "nom_en": "Spinarak",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Déchets",
+      "Moyens de transport",
+      "Choses colorées",
+      "Choses amères"
+    ]
   },
   {
     "id": 110,
@@ -8075,7 +9078,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ariados"
+    "nom_en": "Ariados",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Déchets",
+      "Moyens de transport",
+      "Choses colorées",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 111,
@@ -8174,7 +9186,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mareep"
+    "nom_en": "Mareep",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses en tissu",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 112,
@@ -8273,7 +9294,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Flaaffy"
+    "nom_en": "Flaaffy",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Moyens de transport",
+      "Choses amères"
+    ]
   },
   {
     "id": 113,
@@ -8330,7 +9360,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ampharos"
+    "nom_en": "Ampharos",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses qui brillent",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 114,
@@ -8429,7 +9468,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Azurill"
+    "nom_en": "Azurill",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses qui guérissent",
+      "Moyens de transport",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 115,
@@ -8528,7 +9576,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Marill"
+    "nom_en": "Marill",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses rondes",
+      "Choses avec des symboles",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 116,
@@ -8577,7 +9634,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Azumarill"
+    "nom_en": "Azumarill",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Constructions",
+      "Choses ondoyantes",
+      "Choses avec des symboles",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 117,
@@ -8633,7 +9699,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Wooper (Paldean)"
+    "nom_en": "Wooper (Paldean)",
+    "environnement": "Humide",
+    "preferences": [
+      "Déchets",
+      "Choses liées à la terre",
+      "Choses en pierre",
+      "Choses propres",
+      "Choses à partager",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 118,
@@ -8732,7 +9807,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Iron Leaves"
+    "nom_en": "Iron Leaves",
+    "environnement": "Humide",
+    "preferences": [
+      "Déchets",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses rondes",
+      "Choses amères"
+    ]
   },
   {
     "id": 119,
@@ -8743,7 +9827,16 @@
     "materiaux": [],
     "habitats": [],
     "trouve": false,
-    "nom_en": "Smeargle"
+    "nom_en": "Smeargle",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses en tissu",
+      "Choses étranges",
+      "Choses colorées",
+      "Choses qui brillent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 120,
@@ -8841,7 +9934,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Torchic"
+    "nom_en": "Torchic",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses mignonnes",
+      "Récipients",
+      "Fleurs épanouies",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 121,
@@ -8940,7 +10042,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Combusken"
+    "nom_en": "Combusken",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses pour s'entraîner",
+      "Récipients",
+      "Constructions",
+      "Choses épicées"
+    ]
   },
   {
     "id": 122,
@@ -9039,7 +10150,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Blaziken"
+    "nom_en": "Blaziken",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Récipients",
+      "Constructions",
+      "Choses épicées"
+    ]
   },
   {
     "id": 123,
@@ -9130,7 +10250,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Wingull"
+    "nom_en": "Wingull",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées au vent",
+      "Choses propres",
+      "Choses liées à la mer",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 124,
@@ -9221,7 +10350,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pelipper"
+    "nom_en": "Pelipper",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses liées au vent",
+      "Choses propres"
+    ]
   },
   {
     "id": 125,
@@ -9320,7 +10458,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Makuhita"
+    "nom_en": "Makuhita",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en tissu",
+      "Choses rondes",
+      "Choses en bois",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 126,
@@ -9419,7 +10566,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Hariyama"
+    "nom_en": "Hariyama",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en tissu",
+      "Choses rondes",
+      "Moyens de transport",
+      "Choses épicées"
+    ]
   },
   {
     "id": 127,
@@ -9475,7 +10631,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Absol"
+    "nom_en": "Absol",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses avec du texte",
+      "Choses difficiles",
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 128,
@@ -9531,7 +10696,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Piplup"
+    "nom_en": "Piplup",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses liées au vent",
+      "Choses propres",
+      "Récipients",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 129,
@@ -9630,7 +10804,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Prinplup"
+    "nom_en": "Prinplup",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses liées au vent",
+      "Choses propres",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 130,
@@ -9713,7 +10896,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Empoleon"
+    "nom_en": "Empoleon",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses avec du texte",
+      "Choses en métal",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres"
+    ]
   },
   {
     "id": 131,
@@ -9769,7 +10961,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Audino"
+    "nom_en": "Audino",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses en tissu",
+      "Choses qui guérissent",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Choses amères"
+    ]
   },
   {
     "id": 132,
@@ -9825,7 +11026,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Trubbish"
+    "nom_en": "Trubbish",
+    "environnement": "Humide",
+    "preferences": [
+      "Déchets",
+      "Récipients",
+      "Choses difficiles",
+      "Choses qui brillent",
+      "Choses groupées",
+      "Choses amères"
+    ]
   },
   {
     "id": 133,
@@ -9882,7 +11092,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Garbodor"
+    "nom_en": "Garbodor",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses acidulées",
+      "Choses difficiles",
+      "Choses groupées",
+      "Choses qui brillent",
+      "Déchets",
+      "Récipients"
+    ]
   },
   {
     "id": 134,
@@ -9938,7 +11157,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Zorua"
+    "nom_en": "Zorua",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses qui brillent",
+      "Choses luxueuses",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses à partager",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 135,
@@ -10037,7 +11265,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Zoroark"
+    "nom_en": "Zoroark",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses qui brillent",
+      "Choses luxueuses",
+      "Choses en verre",
+      "Choses étranges",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 136,
@@ -10135,7 +11372,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Minccino"
+    "nom_en": "Minccino",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses en tissu",
+      "Moyens de transport",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 137,
@@ -10192,7 +11438,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cinccino"
+    "nom_en": "Cinccino",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses douces",
+      "Choses en tissu",
+      "Choses mignonnes",
+      "Choses propres",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 138,
@@ -10290,7 +11545,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Grubbin"
+    "nom_en": "Grubbin",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses électriques",
+      "Choses amusantes à regarder",
+      "Choses liées à la terre",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 139,
@@ -10347,7 +11611,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Charjabug"
+    "nom_en": "Charjabug",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses électriques",
+      "Choses amusantes à regarder",
+      "Choses en verre",
+      "Choses carrées",
+      "Choses amères"
+    ]
   },
   {
     "id": 140,
@@ -10404,7 +11677,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vikavolt"
+    "nom_en": "Vikavolt",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses âcres",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses liées à la nature",
+      "Choses liées au vent",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 141,
@@ -10460,7 +11742,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mimikyu"
+    "nom_en": "Mimikyu",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses mignonnes",
+      "Choses électriques",
+      "Choses en tissu",
+      "Choses à partager",
+      "Choses amères"
+    ]
   },
   {
     "id": 142,
@@ -10558,7 +11849,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Smoliv"
+    "nom_en": "Smoliv",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses mignonnes",
+      "Choses en verre",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 143,
@@ -10657,7 +11957,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dolliv"
+    "nom_en": "Dolliv",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses qui brillent",
+      "Choses pour s'entraîner",
+      "Choses en verre",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 144,
@@ -10714,7 +12023,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Arboliva"
+    "nom_en": "Arboliva",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses âcres",
+      "Choses électriques",
+      "Choses pour s'entraîner",
+      "Choses qui brillent",
+      "Choses qui guérissent"
+    ]
   },
   {
     "id": 145,
@@ -10770,7 +12088,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tatsugiri (Curly)"
+    "nom_en": "Tatsugiri (Curly)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses carrées",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses qui tournent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1451,
@@ -10826,7 +12153,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tatsugiri (Droopy)"
+    "nom_en": "Tatsugiri (Droopy)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses carrées",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses qui tournent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 1452,
@@ -10882,7 +12218,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tatsugiri (Stretchy)"
+    "nom_en": "Tatsugiri (Stretchy)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses carrées",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses qui tournent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 146,
@@ -10938,7 +12283,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ekans"
+    "nom_en": "Ekans",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses épicées",
+      "Choses fines",
+      "Choses liées à la nature",
+      "Choses qui tournent",
+      "Déchets"
+    ]
   },
   {
     "id": 147,
@@ -10994,7 +12348,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Arbok"
+    "nom_en": "Arbok",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses épicées",
+      "Choses fines",
+      "Choses liées à la nature",
+      "Choses qui tournent",
+      "Déchets"
+    ]
   },
   {
     "id": 148,
@@ -11038,7 +12401,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cleffa"
+    "nom_en": "Cleffa",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses colorées",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses rondes",
+      "Choses sucrées",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 149,
@@ -11112,7 +12484,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Clefairy"
+    "nom_en": "Clefairy",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses à partager",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses sucrées",
+      "Fleurs épanouies",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 150,
@@ -11187,7 +12568,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Clefable"
+    "nom_en": "Clefable",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Fleurs épanouies",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 151,
@@ -11243,7 +12633,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Igglybuff"
+    "nom_en": "Igglybuff",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses mignonnes",
+      "Lieux pour jouer",
+      "Choses qui guérissent",
+      "Choses qui font du bruit",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 152,
@@ -11341,7 +12740,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Jigglypuff"
+    "nom_en": "Jigglypuff",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses ondoyantes",
+      "Choses qui guérissent",
+      "Choses sucrées",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 153,
@@ -11398,7 +12806,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Wigglytuff"
+    "nom_en": "Wigglytuff",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 154,
@@ -11496,7 +12913,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Diglett"
+    "nom_en": "Diglett",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Lieux pour jouer",
+      "Choses mignonnes",
+      "Choses à partager",
+      "Choses fines",
+      "Choses amères"
+    ]
   },
   {
     "id": 155,
@@ -11595,7 +13021,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dugtrio"
+    "nom_en": "Dugtrio",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la terre",
+      "Lieux pour jouer",
+      "Choses groupées",
+      "Choses à partager",
+      "Choses fines",
+      "Choses épicées"
+    ]
   },
   {
     "id": 156,
@@ -11652,7 +13087,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Machop"
+    "nom_en": "Machop",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en pierre",
+      "Choses dures",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 157,
@@ -11751,7 +13195,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Machoke"
+    "nom_en": "Machoke",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Constructions",
+      "Choses en pierre",
+      "Choses dures",
+      "Choses à partager",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 158,
@@ -11850,7 +13303,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Machamp"
+    "nom_en": "Machamp",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses pour s'entraîner",
+      "Constructions"
+    ]
   },
   {
     "id": 159,
@@ -11906,7 +13368,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Geodude"
+    "nom_en": "Geodude",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses qui tournent",
+      "Choses rondes",
+      "Choses pour s'entraîner",
+      "Choses âcres"
+    ]
   },
   {
     "id": 160,
@@ -11962,7 +13433,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Graveler"
+    "nom_en": "Graveler",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses qui tournent",
+      "Choses rondes",
+      "Choses pour s'entraîner",
+      "Choses amères"
+    ]
   },
   {
     "id": 161,
@@ -12019,7 +13499,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Golem"
+    "nom_en": "Golem",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses acidulées",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses pour s'entraîner",
+      "Choses qui tournent",
+      "Choses rondes"
+    ]
   },
   {
     "id": 162,
@@ -12075,7 +13564,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magby"
+    "nom_en": "Magby",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses amusantes à regarder",
+      "Choses mignonnes",
+      "Choses ondoyantes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 163,
@@ -12131,7 +13629,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magmar"
+    "nom_en": "Magmar",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses électriques",
+      "Choses dures",
+      "Choses pour s'entraîner",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 164,
@@ -12188,7 +13695,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Magmortar"
+    "nom_en": "Magmortar",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses âcres",
+      "Choses dures",
+      "Choses électriques",
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 165,
@@ -12244,7 +13760,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bonsly"
+    "nom_en": "Bonsly",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses rondes",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 166,
@@ -12342,7 +13867,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Sudowoodo"
+    "nom_en": "Sudowoodo",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 167,
@@ -12417,7 +13951,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Murkrow"
+    "nom_en": "Murkrow",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses qui brillent",
+      "Choses liées au vent",
+      "Choses à partager",
+      "Choses luxueuses",
+      "Choses en tissu",
+      "Choses amères"
+    ]
   },
   {
     "id": 168,
@@ -12492,7 +14035,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Honchkrow"
+    "nom_en": "Honchkrow",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses avec du texte",
+      "Choses en verre",
+      "Choses inquiétantes",
+      "Choses liées au vent",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 169,
@@ -12549,7 +14101,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Larvitar"
+    "nom_en": "Larvitar",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses en pierre",
+      "Choses liées à la terre",
+      "Choses luxueuses",
+      "Choses qui brillent",
+      "Choses imitant des aliments",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 170,
@@ -12606,7 +14167,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Pupitar"
+    "nom_en": "Pupitar",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses luxueuses",
+      "Choses qui brillent",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 171,
@@ -12705,7 +14275,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tyranitar"
+    "nom_en": "Tyranitar",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses dures",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 172,
@@ -12845,7 +14424,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lotad"
+    "nom_en": "Lotad",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Choses propres",
+      "Récipients",
+      "Choses qui font du bruit",
+      "Choses âcres"
+    ]
   },
   {
     "id": 173,
@@ -12943,7 +14531,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lombre"
+    "nom_en": "Lombre",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Choses propres",
+      "Récipients",
+      "Choses qui font du bruit",
+      "Choses amères"
+    ]
   },
   {
     "id": 174,
@@ -13000,7 +14597,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ludicolo"
+    "nom_en": "Ludicolo",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Lieux pour jouer",
+      "Récipients",
+      "Choses qui font du bruit",
+      "Choses âcres"
+    ]
   },
   {
     "id": 175,
@@ -13057,7 +14663,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mawile"
+    "nom_en": "Mawile",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses âcres",
+      "Choses colorées",
+      "Choses en métal",
+      "Choses imitant des aliments",
+      "Choses mignonnes"
+    ]
   },
   {
     "id": 176,
@@ -13113,7 +14728,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Torkoal"
+    "nom_en": "Torkoal",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses en métal",
+      "Choses dures",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 177,
@@ -13211,7 +14835,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kricketot"
+    "nom_en": "Kricketot",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses qui font du bruit",
+      "Choses colorées",
+      "Choses amusantes à regarder",
+      "Choses amères"
+    ]
   },
   {
     "id": 178,
@@ -13309,7 +14942,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kricketune"
+    "nom_en": "Kricketune",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses qui font du bruit",
+      "Choses colorées",
+      "Choses amusantes à regarder",
+      "Choses épicées"
+    ]
   },
   {
     "id": 179,
@@ -13400,7 +15042,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Chatot"
+    "nom_en": "Chatot",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au vent",
+      "Choses en tissu",
+      "Choses fines",
+      "Lieux pour jouer",
+      "Choses qui font du bruit",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 180,
@@ -13498,7 +15149,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Riolu"
+    "nom_en": "Riolu",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses pour s'entraîner",
+      "Choses en tissu",
+      "Constructions",
+      "Choses groupées",
+      "Choses amusantes à regarder",
+      "Choses épicées"
+    ]
   },
   {
     "id": 180,
@@ -13554,7 +15214,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lucario"
+    "nom_en": "Lucario",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses difficiles",
+      "Choses en métal",
+      "Choses pour s'entraîner",
+      "Choses qui guérissent",
+      "Constructions"
+    ]
   },
   {
     "id": 182,
@@ -13610,7 +15279,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Rotom (Heat)"
+    "nom_en": "Rotom (Heat)",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses qui font du bruit",
+      "Choses à partager",
+      "Choses carrées",
+      "Choses amères"
+    ]
   },
   {
     "id": 183,
@@ -13667,7 +15345,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Larvesta"
+    "nom_en": "Larvesta",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses amères",
+      "Choses avec des symboles",
+      "Choses en bois",
+      "Choses liées à la nature",
+      "Choses liées au feu",
+      "Choses pointues"
+    ]
   },
   {
     "id": 184,
@@ -13766,7 +15453,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Volcarona"
+    "nom_en": "Volcarona",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses liées au feu",
+      "Choses avec du texte",
+      "Choses en bois",
+      "Choses avec des symboles",
+      "Choses âcres"
+    ]
   },
   {
     "id": 185,
@@ -13822,7 +15518,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Rowlet"
+    "nom_en": "Rowlet",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées au vent",
+      "Récipients",
+      "Choses qui tournent",
+      "Choses âcres"
+    ]
   },
   {
     "id": 186,
@@ -13879,7 +15584,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dartrix"
+    "nom_en": "Dartrix",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées au vent",
+      "Choses fines",
+      "Choses propres",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 187,
@@ -13978,7 +15692,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Decidueye"
+    "nom_en": "Decidueye",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses avec du texte",
+      "Choses en bois",
+      "Choses inquiétantes",
+      "Choses liées à la nature",
+      "Choses liées au vent"
+    ]
   },
   {
     "id": 188,
@@ -14034,7 +15757,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Scorbunny"
+    "nom_en": "Scorbunny",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses douces",
+      "Choses à partager",
+      "Choses pointues",
+      "Choses âcres"
+    ]
   },
   {
     "id": 189,
@@ -14133,7 +15865,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Raboot"
+    "nom_en": "Raboot",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 190,
@@ -14232,7 +15973,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cinderace"
+    "nom_en": "Cinderace",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Lieux pour jouer",
+      "Choses à partager",
+      "Choses rondes",
+      "Choses épicées"
+    ]
   },
   {
     "id": 191,
@@ -14289,7 +16039,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Skwovet"
+    "nom_en": "Skwovet",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses en bois",
+      "Choses amusantes à regarder",
+      "Choses imitant des aliments",
+      "Choses rondes",
+      "Choses âcres"
+    ]
   },
   {
     "id": 192,
@@ -14345,7 +16104,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Greedent (Cook)"
+    "nom_en": "Greedent (Cook)",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses en métal",
+      "Choses à partager",
+      "Choses imitant des aliments",
+      "Choses luxueuses",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 193,
@@ -14402,7 +16170,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Rolycoly"
+    "nom_en": "Rolycoly",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses dures",
+      "Choses en métal",
+      "Moyens de transport",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 194,
@@ -14459,7 +16236,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Carkol"
+    "nom_en": "Carkol",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses dures",
+      "Choses en métal",
+      "Moyens de transport",
+      "Choses épicées"
+    ]
   },
   {
     "id": 195,
@@ -14558,7 +16344,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Coalossal"
+    "nom_en": "Coalossal",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses dures",
+      "Choses en métal",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses liées au feu",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 196,
@@ -14614,7 +16409,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Toxel"
+    "nom_en": "Toxel",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses qui brillent",
+      "Choses qui font du bruit",
+      "Choses sucrées",
+      "Déchets"
+    ]
   },
   {
     "id": 197,
@@ -14671,7 +16475,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Toxtricity (Amped)"
+    "nom_en": "Toxtricity (Amped)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses électriques",
+      "Choses épicées",
+      "Choses fines",
+      "Choses pointues",
+      "Choses qui font du bruit",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 1971,
@@ -14728,7 +16541,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Toxtricity (Low Key)"
+    "nom_en": "Toxtricity (Low Key)",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses électriques",
+      "Choses fines",
+      "Choses pointues",
+      "Choses qui font du bruit",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 198,
@@ -14818,7 +16640,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dachsbun"
+    "nom_en": "Dachsbun",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses liées au feu",
+      "Choses avec du texte",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 199,
@@ -14909,7 +16740,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Fidough"
+    "nom_en": "Fidough",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses amusantes à regarder",
+      "Choses imitant des aliments",
+      "Choses liées au feu",
+      "Choses mignonnes"
+    ]
   },
   {
     "id": 200,
@@ -14965,7 +16805,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Charcadet"
+    "nom_en": "Charcadet",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en pierre",
+      "Choses étranges",
+      "Choses pour s'entraîner",
+      "Choses luxueuses",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 201,
@@ -15022,7 +16871,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Armarouge"
+    "nom_en": "Armarouge",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses étranges",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 202,
@@ -15079,7 +16937,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ceruledge"
+    "nom_en": "Ceruledge",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses amères",
+      "Choses en pierre",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses liées au feu",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 203,
@@ -15177,7 +17044,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bramblin"
+    "nom_en": "Bramblin",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Déchets",
+      "Choses qui brillent",
+      "Choses difficiles",
+      "Choses amères"
+    ]
   },
   {
     "id": 204,
@@ -15275,7 +17151,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Brambleghast"
+    "nom_en": "Brambleghast",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses difficiles",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses qui brillent",
+      "Déchets"
+    ]
   },
   {
     "id": 205,
@@ -15331,7 +17216,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gimmighoul"
+    "nom_en": "Gimmighoul",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses en métal",
+      "Choses étranges",
+      "Choses qui brillent",
+      "Choses difficiles",
+      "Choses amères"
+    ]
   },
   {
     "id": 206,
@@ -15387,7 +17281,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gholdengo"
+    "nom_en": "Gholdengo",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses âcres",
+      "Choses difficiles",
+      "Choses en métal",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 207,
@@ -15443,7 +17346,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vulpix"
+    "nom_en": "Vulpix",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses douces",
+      "Choses mignonnes",
+      "Choses rondes",
+      "Fleurs épanouies",
+      "Choses amères"
+    ]
   },
   {
     "id": 208,
@@ -15541,7 +17453,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ninetales"
+    "nom_en": "Ninetales",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 209,
@@ -15597,7 +17518,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Poliwag"
+    "nom_en": "Poliwag",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses qui tournent",
+      "Choses rondes",
+      "Choses sucrées",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 210,
@@ -15653,7 +17583,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Poliwhirl"
+    "nom_en": "Poliwhirl",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Choses liées à la nature",
+      "Choses pour s'entraîner",
+      "Choses qui tournent",
+      "Choses amères"
+    ]
   },
   {
     "id": 211,
@@ -15752,7 +17691,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Poliwrath"
+    "nom_en": "Poliwrath",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses propres",
+      "Constructions",
+      "Choses pour s'entraîner",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 212,
@@ -15893,7 +17841,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Politoed"
+    "nom_en": "Politoed",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses groupées",
+      "Choses liées à l'eau",
+      "Choses qui font du bruit",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 213,
@@ -15991,7 +17948,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Abra"
+    "nom_en": "Abra",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses en métal",
+      "Choses étranges",
+      "Choses ondoyantes"
+    ]
   },
   {
     "id": 214,
@@ -16047,7 +18013,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kadabra"
+    "nom_en": "Kadabra",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses en métal",
+      "Choses étranges",
+      "Choses ondoyantes",
+      "Récipients"
+    ]
   },
   {
     "id": 215,
@@ -16146,7 +18121,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Alakazam"
+    "nom_en": "Alakazam",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses étranges",
+      "Choses ondoyantes",
+      "Choses en métal",
+      "Choses avec du texte",
+      "Choses amusantes à regarder",
+      "Choses amères"
+    ]
   },
   {
     "id": 216,
@@ -16244,7 +18228,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mime Jr."
+    "nom_en": "Mime Jr.",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses colorées",
+      "Choses étranges",
+      "Choses mignonnes",
+      "Choses sucrées",
+      "Lieux pour jouer",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 217,
@@ -16301,7 +18294,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mr. Mime"
+    "nom_en": "Mr. Mime",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amères",
+      "Choses amusantes à regarder",
+      "Choses étranges",
+      "Choses mignonnes",
+      "Choses ondoyantes",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 218,
@@ -16357,7 +18359,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Porygon"
+    "nom_en": "Porygon",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amères",
+      "Choses carrées",
+      "Choses colorées",
+      "Choses douces",
+      "Choses étranges",
+      "Constructions"
+    ]
   },
   {
     "id": 219,
@@ -16413,7 +18424,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Porygon2"
+    "nom_en": "Porygon2",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses colorées",
+      "Choses douces",
+      "Choses étranges",
+      "Choses rondes",
+      "Constructions"
+    ]
   },
   {
     "id": 220,
@@ -16469,7 +18489,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Porygon-Z"
+    "nom_en": "Porygon-Z",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses colorées",
+      "Choses douces",
+      "Choses en tissu",
+      "Choses étranges"
+    ]
   },
   {
     "id": 221,
@@ -16567,7 +18596,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dratini"
+    "nom_en": "Dratini",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses fines",
+      "Choses liées à l'eau",
+      "Choses liées au feu",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 222,
@@ -16665,7 +18703,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dragonair"
+    "nom_en": "Dragonair",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses en verre",
+      "Choses fines",
+      "Choses liées à l'eau",
+      "Choses liées au feu",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 223,
@@ -16722,7 +18769,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dragonite"
+    "nom_en": "Dragonite",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses liées au vent",
+      "Choses propres",
+      "Choses avec des symboles",
+      "Fleurs épanouies",
+      "Choses âcres"
+    ]
   },
   {
     "id": 224,
@@ -16778,7 +18834,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cyndaquil"
+    "nom_en": "Cyndaquil",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses en tissu",
+      "Choses fines",
+      "Choses en métal",
+      "Moyens de transport",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 225,
@@ -16876,7 +18941,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Quilava"
+    "nom_en": "Quilava",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en métal",
+      "Choses en tissu",
+      "Choses fines",
+      "Choses liées au feu",
+      "Choses sucrées",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 226,
@@ -16975,7 +19049,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Typhlosion"
+    "nom_en": "Typhlosion",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses âcres",
+      "Choses en métal",
+      "Choses en tissu",
+      "Choses fines",
+      "Choses liées au feu",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 227,
@@ -17049,7 +19132,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Misdreavus"
+    "nom_en": "Misdreavus",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Choses qui brillent",
+      "Choses colorées",
+      "Choses amusantes à regarder",
+      "Choses âcres"
+    ]
   },
   {
     "id": 228,
@@ -17154,7 +19246,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mismagius"
+    "nom_en": "Mismagius",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses à partager",
+      "Choses amères",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses ondoyantes",
+      "Choses qui font du bruit"
+    ]
   },
   {
     "id": 229,
@@ -17210,7 +19311,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Girafarig"
+    "nom_en": "Girafarig",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses acidulées",
+      "Choses amusantes à regarder",
+      "Choses douces",
+      "Choses étranges",
+      "Choses fines",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 230,
@@ -17267,7 +19377,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Farigiraf"
+    "nom_en": "Farigiraf",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses étranges",
+      "Moyens de transport",
+      "Choses amusantes à regarder",
+      "Choses fines",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 231,
@@ -17323,7 +19442,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ralts"
+    "nom_en": "Ralts",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses avec des symboles",
+      "Choses étranges",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 232,
@@ -17421,7 +19549,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kirlia"
+    "nom_en": "Kirlia",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses avec des symboles",
+      "Choses étranges",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 233,
@@ -17520,7 +19657,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gardevoir"
+    "nom_en": "Gardevoir",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses étranges",
+      "Choses luxueuses",
+      "Choses qui guérissent",
+      "Choses amusantes à regarder",
+      "Choses avec des symboles",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 234,
@@ -17577,7 +19723,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Gallade"
+    "nom_en": "Gallade",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses en tissu",
+      "Choses épicées",
+      "Choses étranges",
+      "Choses pour s'entraîner",
+      "Choses qui guérissent",
+      "Constructions"
+    ]
   },
   {
     "id": 235,
@@ -17633,7 +19788,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Plusle"
+    "nom_en": "Plusle",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses douces",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses mignonnes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 236,
@@ -17689,7 +19853,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Minun"
+    "nom_en": "Minun",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses douces",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses épicées",
+      "Choses mignonnes"
+    ]
   },
   {
     "id": 237,
@@ -17746,7 +19919,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Trapinch"
+    "nom_en": "Trapinch",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses dures",
+      "Choses étranges",
+      "Choses amusantes à regarder",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 238,
@@ -17803,7 +19985,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vibrava"
+    "nom_en": "Vibrava",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses liées au feu",
+      "Choses liées à la nature",
+      "Choses luxueuses",
+      "Choses qui font du bruit",
+      "Choses amères"
+    ]
   },
   {
     "id": 239,
@@ -17860,7 +20051,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Flygon"
+    "nom_en": "Flygon",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses liées à la terre",
+      "Choses liées au feu",
+      "Choses liées à la nature",
+      "Choses en pierre",
+      "Choses en bois",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 240,
@@ -17916,7 +20116,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Swablu"
+    "nom_en": "Swablu",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses mignonnes",
+      "Choses amusantes à regarder",
+      "Choses propres",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 241,
@@ -17973,7 +20182,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Altaria"
+    "nom_en": "Altaria",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses douces",
+      "Choses liées au vent",
+      "Choses mignonnes",
+      "Choses amusantes à regarder",
+      "Choses qui font du bruit",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 242,
@@ -18017,7 +20235,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Duskull"
+    "nom_en": "Duskull",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses inquiétantes",
+      "Choses étranges",
+      "Moyens de transport",
+      "Choses en verre",
+      "Choses en tissu",
+      "Choses amères"
+    ]
   },
   {
     "id": 243,
@@ -18061,7 +20288,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dusclops"
+    "nom_en": "Dusclops",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses acidulées",
+      "Choses douces",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Moyens de transport",
+      "Récipients"
+    ]
   },
   {
     "id": 244,
@@ -18106,7 +20342,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dusknoir"
+    "nom_en": "Dusknoir",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses à partager",
+      "Choses amères",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Moyens de transport",
+      "Récipients"
+    ]
   },
   {
     "id": 245,
@@ -18162,7 +20407,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Beldum"
+    "nom_en": "Beldum",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses acidulées",
+      "Choses difficiles",
+      "Choses dures",
+      "Choses en métal",
+      "Choses en pierre",
+      "Choses étranges"
+    ]
   },
   {
     "id": 246,
@@ -18218,7 +20472,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Metang"
+    "nom_en": "Metang",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses en métal",
+      "Choses étranges",
+      "Choses dures",
+      "Choses difficiles",
+      "Choses en pierre",
+      "Choses amères"
+    ]
   },
   {
     "id": 247,
@@ -18275,7 +20538,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Metagross"
+    "nom_en": "Metagross",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses âcres",
+      "Choses dures",
+      "Choses en métal",
+      "Choses étranges",
+      "Choses luxueuses",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 248,
@@ -18332,7 +20604,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Snivy"
+    "nom_en": "Snivy",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à l'eau",
+      "Choses ondoyantes",
+      "Choses qui brillent",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 249,
@@ -18389,7 +20670,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Servine"
+    "nom_en": "Servine",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amères",
+      "Choses en bois",
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Choses propres",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 250,
@@ -18488,7 +20778,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Serperior"
+    "nom_en": "Serperior",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses âcres",
+      "Choses en bois",
+      "Choses fines",
+      "Choses liées à l'eau",
+      "Choses liées à la nature",
+      "Récipients"
+    ]
   },
   {
     "id": 251,
@@ -18544,7 +20843,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Froakie"
+    "nom_en": "Froakie",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses amusantes à regarder",
+      "Récipients",
+      "Choses épicées"
+    ]
   },
   {
     "id": 252,
@@ -18642,7 +20950,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Frogadier"
+    "nom_en": "Frogadier",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses épicées",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses pour s'entraîner",
+      "Choses propres"
+    ]
   },
   {
     "id": 253,
@@ -18741,7 +21058,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Greninja"
+    "nom_en": "Greninja",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses qui brillent",
+      "Choses pour s'entraîner",
+      "Choses amères"
+    ]
   },
   {
     "id": 254,
@@ -18797,7 +21123,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dedenne"
+    "nom_en": "Dedenne",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses amusantes à regarder",
+      "Choses électriques",
+      "Choses imitant des aliments",
+      "Choses mignonnes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 255,
@@ -18853,7 +21188,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Noibat"
+    "nom_en": "Noibat",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses épicées",
+      "Choses imitant des aliments",
+      "Choses liées au feu",
+      "Choses liées au vent",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 256,
@@ -18910,7 +21254,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Noivern"
+    "nom_en": "Noivern",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses âcres",
+      "Choses amusantes à regarder",
+      "Choses imitant des aliments",
+      "Choses liées au feu",
+      "Choses liées au vent",
+      "Lieux pour jouer"
+    ]
   },
   {
     "id": 257,
@@ -18966,7 +21319,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Rookidee"
+    "nom_en": "Rookidee",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Récipients",
+      "Choses fines",
+      "Choses en bois",
+      "Choses acidulées"
+    ]
   },
   {
     "id": 258,
@@ -19022,7 +21384,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Corvisquire"
+    "nom_en": "Corvisquire",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Récipients",
+      "Choses fines",
+      "Choses en bois",
+      "Choses âcres"
+    ]
   },
   {
     "id": 259,
@@ -19121,7 +21492,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Corviknight"
+    "nom_en": "Corviknight",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amères",
+      "Choses en bois",
+      "Choses en métal",
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Récipients"
+    ]
   },
   {
     "id": 260,
@@ -19178,7 +21558,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dreepy"
+    "nom_en": "Dreepy",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses inquiétantes",
+      "Moyens de transport",
+      "Choses étranges",
+      "Choses à partager",
+      "Choses épicées"
+    ]
   },
   {
     "id": 261,
@@ -19277,7 +21666,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Drakloak"
+    "nom_en": "Drakloak",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses liées au feu",
+      "Choses sucrées",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 262,
@@ -19334,7 +21732,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Dragapult"
+    "nom_en": "Dragapult",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses à partager",
+      "Choses épicées",
+      "Choses étranges",
+      "Choses inquiétantes",
+      "Choses liées au feu",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 263,
@@ -19432,7 +21839,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Sprigatito"
+    "nom_en": "Sprigatito",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Récipients",
+      "Choses colorées",
+      "Choses mignonnes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 264,
@@ -19488,7 +21904,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Floragato"
+    "nom_en": "Floragato",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses colorées",
+      "Choses liées à la nature",
+      "Choses mignonnes",
+      "Choses pointues",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 265,
@@ -19545,7 +21970,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Meowscarada"
+    "nom_en": "Meowscarada",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses âcres",
+      "Choses liées à la nature",
+      "Choses luxueuses",
+      "Choses mignonnes",
+      "Choses qui brillent",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 266,
@@ -19601,7 +22035,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Wattrel"
+    "nom_en": "Wattrel",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses difficiles",
+      "Choses électriques",
+      "Choses épicées",
+      "Choses groupées",
+      "Choses liées à la mer",
+      "Choses liées au vent"
+    ]
   },
   {
     "id": 267,
@@ -19658,7 +22101,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kilowattrel"
+    "nom_en": "Kilowattrel",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses liées au vent",
+      "Choses liées à la mer",
+      "Choses groupées",
+      "Choses fines",
+      "Choses âcres"
+    ]
   },
   {
     "id": 268,
@@ -19756,7 +22208,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tinkatink"
+    "nom_en": "Tinkatink",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses en métal",
+      "Choses imitant des aliments",
+      "Choses mignonnes",
+      "Choses pour s'entraîner",
+      "Choses sucrées",
+      "Constructions"
+    ]
   },
   {
     "id": 269,
@@ -19854,7 +22315,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tinkatuff"
+    "nom_en": "Tinkatuff",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses à partager",
+      "Choses acidulées",
+      "Choses en métal",
+      "Choses mignonnes",
+      "Choses pour s'entraîner",
+      "Constructions"
+    ]
   },
   {
     "id": 270,
@@ -19910,7 +22380,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tinkaton (Foreman)"
+    "nom_en": "Tinkaton (Foreman)",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses en métal",
+      "Constructions",
+      "Choses carrées",
+      "Choses pour s'entraîner",
+      "Choses épicées"
+    ]
   },
   {
     "id": 271,
@@ -19966,7 +22445,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Aerodactyl"
+    "nom_en": "Aerodactyl",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses acidulées",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Choses qui tournent"
+    ]
   },
   {
     "id": 272,
@@ -20022,7 +22510,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Cranidos"
+    "nom_en": "Cranidos",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses à partager",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses ondoyantes",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 273,
@@ -20079,7 +22576,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Rampardos"
+    "nom_en": "Rampardos",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses âcres",
+      "Choses dures",
+      "Choses en métal",
+      "Choses en pierre",
+      "Choses luxueuses",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 274,
@@ -20135,7 +22641,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Shieldon"
+    "nom_en": "Shieldon",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses en métal",
+      "Choses luxueuses",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 275,
@@ -20192,7 +22707,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Bastiodon"
+    "nom_en": "Bastiodon",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses en métal",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Choses amères"
+    ]
   },
   {
     "id": 276,
@@ -20248,7 +22772,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tyrunt"
+    "nom_en": "Tyrunt",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses dures",
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pour s'entraîner",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 277,
@@ -20305,7 +22838,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Tyrantrum"
+    "nom_en": "Tyrantrum",
+    "environnement": "Sec",
+    "preferences": [
+      "Choses acidulées",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 278,
@@ -20361,7 +22903,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Amaura"
+    "nom_en": "Amaura",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses en pierre",
+      "Choses dures",
+      "Choses qui brillent",
+      "Choses à partager",
+      "Récipients",
+      "Choses âcres"
+    ]
   },
   {
     "id": 279,
@@ -20418,7 +22969,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Aurorus"
+    "nom_en": "Aurorus",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses acidulées",
+      "Choses avec des symboles",
+      "Choses dures",
+      "Choses en pierre",
+      "Choses qui brillent",
+      "Choses qui font du bruit"
+    ]
   },
   {
     "id": 280,
@@ -20474,7 +23034,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Eevee"
+    "nom_en": "Eevee",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses douces",
+      "Choses en pierre",
+      "Choses mignonnes",
+      "Choses avec du texte",
+      "Choses à partager",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 281,
@@ -20530,7 +23099,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Vaporeon"
+    "nom_en": "Vaporeon",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses propres",
+      "Choses sucrées",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 282,
@@ -20586,7 +23164,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Jolteon"
+    "nom_en": "Jolteon",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses en verre",
+      "Choses épicées",
+      "Choses mignonnes",
+      "Choses pointues",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 283,
@@ -20642,7 +23229,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Flareon"
+    "nom_en": "Flareon",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en bois",
+      "Choses en métal",
+      "Choses épicées",
+      "Choses liées au feu",
+      "Choses mignonnes",
+      "Moyens de transport"
+    ]
   },
   {
     "id": 284,
@@ -20698,7 +23294,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Espeon"
+    "nom_en": "Espeon",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses liées au vent",
+      "Choses mignonnes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 285,
@@ -20742,7 +23347,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Umbreon"
+    "nom_en": "Umbreon",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses amères",
+      "Choses amusantes à regarder",
+      "Choses avec du texte",
+      "Choses luxueuses",
+      "Choses mignonnes",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 286,
@@ -20798,7 +23412,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Leafeon"
+    "nom_en": "Leafeon",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses acidulées",
+      "Choses en tissu",
+      "Choses liées à la nature",
+      "Choses mignonnes",
+      "Choses qui guérissent",
+      "Fleurs épanouies"
+    ]
   },
   {
     "id": 287,
@@ -20854,7 +23477,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Glaceon"
+    "nom_en": "Glaceon",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses à partager",
+      "Choses en verre",
+      "Choses liées à l'eau",
+      "Choses mignonnes",
+      "Choses qui brillent",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 288,
@@ -20910,7 +23542,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Sylveon"
+    "nom_en": "Sylveon",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses en tissu",
+      "Choses liées à la nature",
+      "Choses mignonnes",
+      "Choses qui font du bruit",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 289,
@@ -20940,7 +23581,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Kyogre"
+    "nom_en": "Kyogre",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses luxueuses",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses âcres"
+    ]
   },
   {
     "id": 290,
@@ -20970,7 +23620,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Raikou"
+    "nom_en": "Raikou",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses électriques",
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Choses en verre",
+      "Choses luxueuses",
+      "Choses âcres"
+    ]
   },
   {
     "id": 291,
@@ -21000,7 +23659,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Entei"
+    "nom_en": "Entei",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses amères",
+      "Choses avec des symboles",
+      "Choses en pierre",
+      "Choses liées au feu",
+      "Choses luxueuses",
+      "Choses pour s'entraîner"
+    ]
   },
   {
     "id": 292,
@@ -21030,7 +23698,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Suicune"
+    "nom_en": "Suicune",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses acidulées",
+      "Choses amusantes à regarder",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses propres",
+      "Choses qui guérissent"
+    ]
   },
   {
     "id": 293,
@@ -21060,7 +23737,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Volcanion"
+    "nom_en": "Volcanion",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses liées à l'eau",
+      "Choses en pierre",
+      "Récipients",
+      "Choses avec des symboles",
+      "Choses épicées"
+    ]
   },
   {
     "id": 294,
@@ -21090,7 +23776,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Articuno"
+    "nom_en": "Articuno",
+    "environnement": "Frais",
+    "preferences": [
+      "Choses acidulées",
+      "Choses avec des symboles",
+      "Choses liées à l'eau",
+      "Choses liées au vent",
+      "Choses luxueuses",
+      "Choses qui brillent"
+    ]
   },
   {
     "id": 295,
@@ -21120,7 +23815,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Zapdos"
+    "nom_en": "Zapdos",
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses avec des symboles",
+      "Choses électriques",
+      "Choses en verre",
+      "Choses épicées",
+      "Choses liées au vent",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 296,
@@ -21150,7 +23854,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Moltres"
+    "nom_en": "Moltres",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses avec des symboles",
+      "Choses en pierre",
+      "Choses épicées",
+      "Choses liées au feu",
+      "Choses liées au vent",
+      "Choses luxueuses"
+    ]
   },
   {
     "id": 297,
@@ -21180,7 +23893,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Lugia"
+    "nom_en": "Lugia",
+    "environnement": "Humide",
+    "preferences": [
+      "Choses âcres",
+      "Choses avec des symboles",
+      "Choses étranges",
+      "Choses liées à l'eau",
+      "Choses liées à la mer",
+      "Choses liées au vent"
+    ]
   },
   {
     "id": 298,
@@ -21210,7 +23932,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Ho-Oh"
+    "nom_en": "Ho-Oh",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses avec des symboles",
+      "Choses en bois",
+      "Choses épicées",
+      "Choses liées à la nature",
+      "Choses liées au feu",
+      "Choses liées au vent"
+    ]
   },
   {
     "id": 299,
@@ -21240,7 +23971,16 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mewtwo"
+    "nom_en": "Mewtwo",
+    "environnement": "Sombre",
+    "preferences": [
+      "Choses étranges",
+      "Choses amusantes à regarder",
+      "Choses avec du texte",
+      "Choses difficiles",
+      "Choses en pierre",
+      "Choses âcres"
+    ]
   },
   {
     "id": 300,
@@ -21270,6 +24010,15 @@
       }
     ],
     "trouve": false,
-    "nom_en": "Mew"
+    "nom_en": "Mew",
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses amusantes à regarder",
+      "Choses difficiles",
+      "Choses étranges",
+      "Choses luxueuses",
+      "Choses sucrées",
+      "Lieux pour jouer"
+    ]
   }
 ]

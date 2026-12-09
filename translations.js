@@ -332,6 +332,70 @@ window.POKOPIA_TRANSLATIONS = {
   },
 };
 
+// ── ENVIRONNEMENT PRÉFÉRÉ (source: serebii.net « Ideal Habitat ») ─────────────
+window.POKOPIA_TRANSLATIONS.environnements = {
+  'Lumineux': 'Bright',
+  'Sombre':   'Dark',
+  'Chaud':    'Warm',
+  'Frais':    'Cool',
+  'Humide':   'Humid',
+  'Sec':      'Dry',
+};
+
+// ── PRÉFÉRENCES / « ce qu'il aime » (source: serebii.net/pokemonpokopia/favorites.shtml)
+window.POKOPIA_TRANSLATIONS.preferences = {
+  'Choses à partager':            'Group activities',
+  'Choses amusantes à regarder':  'Watching stuff',
+  'Choses avec des symboles':     'Symbols',
+  'Choses avec du texte':         'Letters and words',
+  'Choses carrées':               'Blocky stuff',
+  'Choses colorées':              'Colorful stuff',
+  'Choses difficiles':            'Complicated stuff',
+  'Choses douces':                'Soft stuff',
+  'Choses dures':                 'Hard stuff',
+  'Choses électriques':           'Electronics',
+  'Choses en bois':               'Wooden stuff',
+  'Choses en métal':              'Metal stuff',
+  'Choses en pierre':             'Stone stuff',
+  'Choses en tissu':              'Fabric',
+  'Choses en verre':              'Glass stuff',
+  'Choses étranges':              'Strange stuff',
+  'Choses fines':                 'Slender objects',
+  'Choses groupées':              'Gatherings',
+  'Choses imitant des aliments':  'Looks like food',
+  'Choses inquiétantes':          'Spooky stuff',
+  "Choses liées à l'eau":         'Lots of water',
+  'Choses liées à la mer':        'Ocean vibes',
+  'Choses liées à la nature':     'Lots of nature',
+  'Choses liées à la terre':      'Lots of dirt',
+  'Choses liées au feu':          'Lots of fire',
+  'Choses liées au vent':         'Nice breezes',
+  'Choses luxueuses':             'Luxury',
+  'Choses mignonnes':             'Cute stuff',
+  'Choses ondoyantes':            'Wobbly stuff',
+  'Choses pointues':              'Sharp stuff',
+  "Choses pour s'entraîner":      'Exercise',
+  'Choses propres':               'Cleanliness',
+  'Choses qui brillent':          'Shiny stuff',
+  'Choses qui font du bruit':     'Noisy stuff',
+  'Choses qui guérissent':        'Healing',
+  'Choses qui tournent':          'Spinning stuff',
+  'Choses rondes':                'Round stuff',
+  'Constructions':                'Construction',
+  'Déchets':                      'Garbage',
+  'Fleurs épanouies':             'Pretty flowers',
+  'Lieux pour jouer':             'Play spaces',
+  'Moyens de transport':          'Rides',
+  'Récipients':                   'Containers',
+  'Rien':                         'Nothing',
+  // Saveurs
+  'Choses sucrées':               'Sweet flavors',
+  'Choses acidulées':             'Sour flavors',
+  'Choses épicées':               'Spicy flavors',
+  'Choses amères':                'Bitter flavors',
+  'Choses âcres':                 'Dry flavors',
+};
+
 // ── ITEMS (ressources) ────────────────────────────────────────────────────────
 // Dictionnaire complet de tous les items du jeu
 window.POKOPIA_TRANSLATIONS.items = {
