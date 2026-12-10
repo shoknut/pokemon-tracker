@@ -1551,6 +1551,7 @@
       if (resDlc2 && resDlc2.ok) {
         dlc2List = await resDlc2.json();
         dlc2List.forEach(p => p.cat = 'dlc2');
+        dlc2List.sort((a, b) => (a.numero ?? a.id - 3000) - (b.numero ?? b.id - 3000));
       }
       pokemons = [...mainList, ...eventList, ...dlcList, ...dlc2List];
       // Compteurs d'onglets
@@ -1691,7 +1692,7 @@
       const displayName = lang === 'en' ? (p.nom_en || p.nom) : p.nom;
       return `<div class="card ${found?'found':''}" data-id="${p.id}"
         style="animation-delay:${Math.min(i*18,500)}ms" onclick="window._openModal(${p.id})">
-        <span class="card-id">${p.cat === "event" ? "⭐ #" + (p.id - 1000) : p.cat === "dlc" ? "🫧 #" + (p.id - 2000) : p.cat === "dlc2" ? "📸 #" + (p.id - 3000) : "#" + p.id}</span>
+        <span class="card-id">${p.cat === "event" ? "⭐ #" + (p.id - 1000) : p.cat === "dlc" ? "🫧 #" + (p.id - 2000) : p.cat === "dlc2" ? "📸 #" + (p.numero ?? p.id - 3000) : "#" + p.id}</span>
         <img class="card-img" src="${p.image}" alt="${displayName}"
           onerror="this.src='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${p.pokedexId}.png'"/>
         <div class="card-name">${displayName}</div>

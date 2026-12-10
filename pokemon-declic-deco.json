@@ -1,6 +1,7 @@
 [
   {
     "id": 3001,
+    "numero": 1,
     "pokedexId": "10",
     "nom": "Chenipan",
     "nom_en": "Caterpie",
@@ -9,7 +10,50 @@
     "materiaux": [
       "Désordre"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Parterre de fleurs stylées",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/271.png",
+        "ressources": "Fleurs adorables x4",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -23,6 +67,7 @@
   },
   {
     "id": 3002,
+    "numero": 2,
     "pokedexId": "11",
     "nom": "Chrysacier",
     "nom_en": "Metapod",
@@ -31,7 +76,50 @@
     "materiaux": [
       "Désordre"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Parterre de fleurs stylées sous un arbre",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/272.png",
+        "ressources": "Fleurs adorables x4, Arbre (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -45,6 +133,7 @@
   },
   {
     "id": 3003,
+    "numero": 3,
     "pokedexId": "12",
     "nom": "Papilusion",
     "nom_en": "Butterfree",
@@ -53,7 +142,50 @@
     "materiaux": [
       "Désordre"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Salle de concert fleurie",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/274.png",
+        "ressources": "Micro sur pied x1, Fleurs adorables x4, Piano à queue x1, Banc ou Canapé (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -67,6 +199,7 @@
   },
   {
     "id": 3004,
+    "numero": 4,
     "pokedexId": "84",
     "nom": "Doduo",
     "nom_en": "Doduo",
@@ -75,7 +208,50 @@
     "materiaux": [
       "Recherche"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Exposition de sculpture sur ballon",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/283.png",
+        "ressources": "Ballons de baudruche x2, Ballon à sculpter x1, Table (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Chaud",
     "preferences": [
@@ -89,6 +265,7 @@
   },
   {
     "id": 3005,
+    "numero": 5,
     "pokedexId": "85",
     "nom": "Dodrio",
     "nom_en": "Dodrio",
@@ -98,7 +275,50 @@
       "Recherche",
       "Vol"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Présentoirs à accessoires",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/284.png",
+        "ressources": "Présentoir à accessoires x3, Piédestal (au choix) x3",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Chaud",
     "preferences": [
@@ -112,6 +332,7 @@
   },
   {
     "id": 3006,
+    "numero": 6,
     "pokedexId": "209",
     "nom": "Snubbull",
     "nom_en": "Snubbull",
@@ -120,7 +341,50 @@
     "materiaux": [
       "Recherche"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Futon de personne bien préparée",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/275.png",
+        "ressources": "Réveil x1, Futon x1, Pile de chemises x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -134,17 +398,74 @@
   },
   {
     "id": 3007,
+    "numero": 7,
     "pokedexId": "210",
     "nom": "Granbull",
     "nom_en": "Granbull",
     "slug": "granbull",
     "image": "https://www.pokebip.com/pokedex-images/300/210.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false
+    "materiaux": [
+      "Recherche",
+      "Broyage"
+    ],
+    "habitats": [
+      {
+        "nom": "Espace de détente bien ventilé",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/276.png",
+        "ressources": "Ventilateur x1, Futon x1, Télévision cathodique x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses colorées",
+      "Choses en tissu",
+      "Récipients",
+      "Choses imitant des aliments",
+      "Choses épicées"
+    ]
   },
   {
     "id": 3008,
+    "numero": 8,
     "pokedexId": "300",
     "nom": "Skitty",
     "nom_en": "Skitty",
@@ -153,7 +474,50 @@
     "materiaux": [
       "Animation"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Décor de photo doté d'un cœur",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/280.png",
+        "ressources": "Fleurs maritimes x2, Cœur géant lumineux x1, Banc ou Canapé (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -167,6 +531,7 @@
   },
   {
     "id": 3009,
+    "numero": 9,
     "pokedexId": "301",
     "nom": "Delcatty",
     "nom_en": "Delcatty",
@@ -176,7 +541,50 @@
       "Recherche",
       "Animation"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Espace de jeu tout doux",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/282.png",
+        "ressources": "Coussin géant x1, Dé moelleux x1, Poké Plumet x1, Peluche (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Lumineux",
     "preferences": [
@@ -190,6 +598,7 @@
   },
   {
     "id": 3010,
+    "numero": 10,
     "pokedexId": "387",
     "nom": "Tortipouss",
     "nom_en": "Turtwig",
@@ -198,7 +607,50 @@
     "materiaux": [
       "Fertilisation"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Parterre de fleurs stylées",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/271.png",
+        "ressources": "Fleurs adorables x4",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Humide",
     "preferences": [
@@ -212,6 +664,7 @@
   },
   {
     "id": 3011,
+    "numero": 11,
     "pokedexId": "388",
     "nom": "Boskara",
     "nom_en": "Grotle",
@@ -221,7 +674,50 @@
       "Fertilisation",
       "Broyage"
     ],
-    "habitats": [],
+    "habitats": [
+      {
+        "nom": "Parterre de fleurs stylées riveraines",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/273.png",
+        "ressources": "Fleurs adorables x4, Étendue d'eau x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
     "trouve": false,
     "environnement": "Humide",
     "preferences": [
@@ -235,17 +731,539 @@
   },
   {
     "id": 3012,
+    "numero": 12,
     "pokedexId": "389",
     "nom": "Torterra",
     "nom_en": "Torterra",
     "slug": "torterra",
     "image": "https://www.pokebip.com/pokedex-images/300/389.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false
+    "materiaux": [
+      "Fertilisation",
+      "Aplanissement"
+    ],
+    "habitats": [
+      {
+        "nom": "Espace de réflexion",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/286.png",
+        "ressources": "Coussin ordinaire x1, Rouleau mural x1, Bonsaï Torterra x1, Piédestal (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Choses en bois",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Constructions",
+      "Choses âcres"
+    ]
+  },
+  {
+    "id": 3014,
+    "numero": 13,
+    "pokedexId": "548",
+    "nom": "Chlorobule",
+    "nom_en": "Petilil",
+    "slug": "chlorobule",
+    "image": "https://www.pokebip.com/pokedex-images/300/548.png?v=1.0",
+    "materiaux": [
+      "Fertilisation"
+    ],
+    "habitats": [
+      {
+        "nom": "Train miniature et klaxon à poire",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/281.png",
+        "ressources": "Jeu de construction x1, Train miniature x1, Klaxon à poire x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses liées à la terre",
+      "Choses liées à l'eau",
+      "Choses rondes",
+      "Choses sucrées"
+    ]
+  },
+  {
+    "id": 3015,
+    "numero": 14,
+    "pokedexId": "549",
+    "nom": "Fragilady",
+    "nom_en": "Lilligant",
+    "slug": "fragilady",
+    "image": "https://www.pokebip.com/pokedex-images/300/549.png?v=1.0",
+    "materiaux": [
+      "Fertilisation",
+      "Troc"
+    ],
+    "habitats": [
+      {
+        "nom": "Cabine d'essayage avec portant",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/279.png",
+        "ressources": "Cabine d'essayage x1, Portant à vêtements x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Humide",
+    "preferences": [
+      "Choses liées à la nature",
+      "Fleurs épanouies",
+      "Choses liées à la terre",
+      "Choses luxueuses",
+      "Choses propres",
+      "Choses acidulées"
+    ]
+  },
+  {
+    "id": 3016,
+    "numero": 15,
+    "pokedexId": "653",
+    "nom": "Feunnec",
+    "nom_en": "Fennekin",
+    "slug": "feunnec",
+    "image": "https://www.pokebip.com/pokedex-images/300/653.png?v=1.0",
+    "materiaux": [
+      "Combustion"
+    ],
+    "habitats": [
+      {
+        "nom": "Coin beauté pour grande personne",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/278.png",
+        "ressources": "Sac scolaire x1, Siège (au choix) x1, Coiffeuse (au choix) x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses mignonnes",
+      "Choses fines",
+      "Choses en bois",
+      "Lieux pour jouer",
+      "Choses sucrées"
+    ]
+  },
+  {
+    "id": 3017,
+    "numero": 16,
+    "pokedexId": "654",
+    "nom": "Roussil",
+    "nom_en": "Braixen",
+    "slug": "roussil",
+    "image": "https://www.pokebip.com/pokedex-images/300/654.png?v=1.0",
+    "materiaux": [
+      "Troc",
+      "Combustion"
+    ],
+    "habitats": [
+      {
+        "nom": "Cabine d'essayage avec portant",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/279.png",
+        "ressources": "Cabine d'essayage x1, Portant à vêtements x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses étranges",
+      "Choses fines",
+      "Choses en bois",
+      "Récipients",
+      "Choses épicées"
+    ]
+  },
+  {
+    "id": 3018,
+    "numero": 17,
+    "pokedexId": "655",
+    "nom": "Goupelin",
+    "nom_en": "Delphox",
+    "slug": "goupelin",
+    "image": "https://www.pokebip.com/pokedex-images/300/655.png?v=1.0",
+    "materiaux": [
+      "Combustion",
+      "Rangement"
+    ],
+    "habitats": [
+      {
+        "nom": "Spectacle de magie intrigant",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/285.png",
+        "ressources": "Boîte magique x1, Canon à fumée x2",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Chaud",
+    "preferences": [
+      "Choses liées au feu",
+      "Choses étranges",
+      "Choses fines",
+      "Choses en bois",
+      "Choses difficiles",
+      "Choses amères"
+    ]
+  },
+  {
+    "id": 3021,
+    "numero": 18,
+    "pokedexId": "868",
+    "nom": "Crèmy",
+    "nom_en": "Milcery",
+    "slug": "cremy",
+    "image": "https://www.pokebip.com/pokedex-images/300/868.png?v=1.0",
+    "materiaux": [
+      "Désordre"
+    ],
+    "habitats": [
+      {
+        "nom": "Assortiment de meubles gourmands",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/287.png",
+        "ressources": "Tabouret gourmandise x1, Table gourmandise x1, Lit gourmandise x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Rare",
+          "etoiles": 2
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses douces",
+      "Choses qui brillent",
+      "Choses imitant des aliments",
+      "Choses en verre",
+      "Choses sucrées"
+    ]
+  },
+  {
+    "id": 3022,
+    "numero": 19,
+    "pokedexId": "869",
+    "nom": "Starmilly",
+    "nom_en": "Galcremie",
+    "slug": "starmilly",
+    "image": "https://www.pokebip.com/pokedex-images/300/869.png?v=1.0",
+    "materiaux": [
+      "Tendances"
+    ],
+    "habitats": [
+      {
+        "nom": "Boutique d'accessoires",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/277.png",
+        "ressources": "Sac scolaire x1, Table (au choix) x4",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Lumineux",
+    "preferences": [
+      "Choses mignonnes",
+      "Choses luxueuses",
+      "Choses à partager",
+      "Choses qui brillent",
+      "Choses avec des symboles",
+      "Choses sucrées"
+    ]
   },
   {
     "id": 3013,
+    "numero": 20,
     "pokedexId": "488",
     "nom": "Cresselia",
     "nom_en": "Cresselia",
@@ -265,171 +1283,6 @@
       "Choses avec du texte",
       "Choses avec des symboles",
       "Choses âcres"
-    ]
-  },
-  {
-    "id": 3014,
-    "pokedexId": "548",
-    "nom": "Chlorobule",
-    "nom_en": "Petilil",
-    "slug": "chlorobule",
-    "image": "https://www.pokebip.com/pokedex-images/300/548.png?v=1.0",
-    "materiaux": [
-      "Fertilisation"
-    ],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Humide",
-    "preferences": [
-      "Choses liées à la nature",
-      "Fleurs épanouies",
-      "Choses liées à la terre",
-      "Choses liées à l'eau",
-      "Choses rondes",
-      "Choses sucrées"
-    ]
-  },
-  {
-    "id": 3015,
-    "pokedexId": "549",
-    "nom": "Fragilady",
-    "nom_en": "Lilligant",
-    "slug": "fragilady",
-    "image": "https://www.pokebip.com/pokedex-images/300/549.png?v=1.0",
-    "materiaux": [
-      "Fertilisation",
-      "Troc"
-    ],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Humide",
-    "preferences": [
-      "Choses liées à la nature",
-      "Fleurs épanouies",
-      "Choses liées à la terre",
-      "Choses luxueuses",
-      "Choses propres",
-      "Choses acidulées"
-    ]
-  },
-  {
-    "id": 3016,
-    "pokedexId": "653",
-    "nom": "Feunnec",
-    "nom_en": "Fennekin",
-    "slug": "feunnec",
-    "image": "https://www.pokebip.com/pokedex-images/300/653.png?v=1.0",
-    "materiaux": [
-      "Combustion"
-    ],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Chaud",
-    "preferences": [
-      "Choses liées au feu",
-      "Choses mignonnes",
-      "Choses fines",
-      "Choses en bois",
-      "Lieux pour jouer",
-      "Choses sucrées"
-    ]
-  },
-  {
-    "id": 3017,
-    "pokedexId": "654",
-    "nom": "Roussil",
-    "nom_en": "Braixen",
-    "slug": "roussil",
-    "image": "https://www.pokebip.com/pokedex-images/300/654.png?v=1.0",
-    "materiaux": [
-      "Troc",
-      "Combustion"
-    ],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Chaud",
-    "preferences": [
-      "Choses liées au feu",
-      "Choses étranges",
-      "Choses fines",
-      "Choses en bois",
-      "Récipients",
-      "Choses épicées"
-    ]
-  },
-  {
-    "id": 3018,
-    "pokedexId": "655",
-    "nom": "Goupelin",
-    "nom_en": "Delphox",
-    "slug": "goupelin",
-    "image": "https://www.pokebip.com/pokedex-images/300/655.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false
-  },
-  {
-    "id": 3019,
-    "pokedexId": "684",
-    "nom": "Sucroquin",
-    "nom_en": "Swirlix",
-    "slug": "sucroquin",
-    "image": "https://www.pokebip.com/pokedex-images/300/684.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false
-  },
-  {
-    "id": 3020,
-    "pokedexId": "685",
-    "nom": "Cupcanaille",
-    "nom_en": "Slurpuff",
-    "slug": "cupcanaille",
-    "image": "https://www.pokebip.com/pokedex-images/300/685.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false
-  },
-  {
-    "id": 3021,
-    "pokedexId": "868",
-    "nom": "Crèmy",
-    "nom_en": "Milcery",
-    "slug": "cremy",
-    "image": "https://www.pokebip.com/pokedex-images/300/868.png?v=1.0",
-    "materiaux": [
-      "Désordre"
-    ],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Lumineux",
-    "preferences": [
-      "Choses mignonnes",
-      "Choses douces",
-      "Choses qui brillent",
-      "Choses imitant des aliments",
-      "Choses en verre",
-      "Choses sucrées"
-    ]
-  },
-  {
-    "id": 3022,
-    "pokedexId": "869",
-    "nom": "Starmilly",
-    "nom_en": "Galcremie",
-    "slug": "starmilly",
-    "image": "https://www.pokebip.com/pokedex-images/300/869.png?v=1.0",
-    "materiaux": [],
-    "habitats": [],
-    "trouve": false,
-    "environnement": "Lumineux",
-    "preferences": [
-      "Choses mignonnes",
-      "Choses luxueuses",
-      "Choses à partager",
-      "Choses qui brillent",
-      "Choses avec des symboles",
-      "Choses sucrées"
     ]
   }
 ]
