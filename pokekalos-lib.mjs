@@ -133,7 +133,8 @@ export const LIKES_FIXES = {
   'Fleur épanouies':             'Fleurs épanouies',
   'Chaude':                      'Chaud',
 };
-const fixLike = s => LIKES_FIXES[s] || s;
+// Apostrophe typographique (’) → droite ('), comme dans translations.js
+const fixLike = s => { s = s.replace(/’/g, "'"); return LIKES_FIXES[s] || s; };
 
 // Les textes « Aucun … connu à ce jour » donnent des valeurs vides.
 function parseLikes($) {

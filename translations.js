@@ -330,6 +330,7 @@ window.POKOPIA_TRANSLATIONS = {
     'Trésors de la mer':                      'Ocean Treasures',
     'Zone de conférence sableuse':            'Sandy Speech',
     'Zone de fouille dans le sable':          'Sandy Digging Spot',
+    'Traîneau rempli de cadeaux':             'Present Delivery',
     // Habitats Déclic déco (noms officiels Serebii)
     'Assortiment de meubles gourmands':       'Sweets Overload',
     "Boutique d'accessoires":                 'Accessory Shop',
@@ -827,6 +828,8 @@ window.POKOPIA_TRANSLATIONS.items = {
   "Harpe":                           "Harp",
   "Plot transmetteur sans fil":      "Wireless Power-Transmitter Post",
   "Piédestal (au choix)":            "Pedestal (any)",
+  "Cerfrousse décoratif":            "Ornamental Stantler",
+  "Traîneau":                        "Sleigh",
   // Déclic déco (noms officiels Serebii)
   "Arbre (au choix)":                "Tree (any)",
   "Ballon à sculpter":               "Balloon Art",

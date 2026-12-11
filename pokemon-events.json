@@ -1105,9 +1105,63 @@
     "nom_en": "Delibird",
     "slug": "cadoizo",
     "image": "https://www.pokebip.com/pokedex-images/300/225.png?v=1.0",
-    "materiaux": [],
+    "materiaux": [
+      "Stockage"
+    ],
     "evenement": "Les cadeaux de Cadoizo (11 décembre 2026 - 10 janvier 2027)",
-    "habitats": [],
-    "trouve": false
+    "habitats": [
+      {
+        "nom": "Traîneau rempli de cadeaux",
+        "image": "https://www.media.pokekalos.fr/img/jeux/pokopia/habitats/288.png",
+        "ressources": "Cerfrousse décoratif x2, Traîneau x1",
+        "horaires": [
+          {
+            "label": "Matin",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/matin.png"
+          },
+          {
+            "label": "Journée",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/journee.png"
+          },
+          {
+            "label": "Soir",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/soir.png"
+          },
+          {
+            "label": "Nuit",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/horaires/nuit.png"
+          }
+        ],
+        "meteo": [
+          {
+            "label": "Ensoleillé",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/soleil.png"
+          },
+          {
+            "label": "Couvert",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/nuageux.png"
+          },
+          {
+            "label": "Pluie",
+            "icon": "https://www.pokebip.com/pokedex-images/pokopia/meteo/pluie.png"
+          }
+        ],
+        "rarete": {
+          "label": "Commun",
+          "etoiles": 1
+        },
+        "zones": "Toutes"
+      }
+    ],
+    "trouve": false,
+    "environnement": "Frais",
+    "preferences": [
+      "Choses liées à l'eau",
+      "Choses liées au vent",
+      "Choses qui brillent",
+      "Choses imitant des aliments",
+      "Choses à partager",
+      "Choses acidulées"
+    ]
   }
 ]
